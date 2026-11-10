@@ -31,6 +31,7 @@ import './functions/svg-draw';
 import './functions/hero-animation';
 import './functions/sticky';
 import './functions/blogAdBar';
+import './functions/utm-capture';
 
 // Call Alpine.
 window.Alpine = Alpine;
