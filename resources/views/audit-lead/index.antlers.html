@@ -85,6 +85,15 @@ meta_description: 'Find out exactly what is holding your website back in Google.
                         </div>
                     </label>
 
+                    <input type="hidden" name="source_url" value="">
+                    <input type="hidden" name="landing_url" value="">
+                    <input type="hidden" name="utm_source" value="">
+                    <input type="hidden" name="utm_medium" value="">
+                    <input type="hidden" name="utm_campaign" value="">
+                    <input type="hidden" name="utm_content" value="">
+                    <input type="hidden" name="utm_term" value="">
+                    <input type="hidden" name="gclid" value="">
+
                     <div class="wj-turnstile-slot mb-6 flex justify-center" data-wj-turnstile-slot data-wj-turnstile-sitekey="{{ config:turnstile:site_key }}"></div>
 
                     <template x-if="errorMessage">
@@ -299,6 +308,12 @@ function auditLead() {
 
             const csrf = formEl?.querySelector('input[name="_token"]')?.value;
 
+            const tracking = {};
+            ['source_url', 'landing_url', 'utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'gclid'].forEach((name) => {
+                const input = formEl?.querySelector(`input[name="${name}"]`);
+                tracking[name] = input ? input.value : '';
+            });
+
             this.submitting = true;
 
             try {
@@ -316,6 +331,7 @@ function auditLead() {
                         email: this.form.email,
                         url: this.form.url,
                         marketing_budget: this.form.marketing_budget,
+                        ...tracking,
                         'cf-turnstile-response': token,
                     }),
                 });

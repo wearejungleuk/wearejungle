@@ -83,6 +83,62 @@ tabs:
               display: 'Sent to Trakd Webhook'
               default: false
       -
+        display: Attribution
+        fields:
+          -
+            handle: source_url
+            field:
+              type: text
+              display: 'Source URL'
+              instructions: 'Full URL (with query string) at submit time.'
+              read_only: true
+              listable: true
+          -
+            handle: landing_url
+            field:
+              type: text
+              display: 'Landing URL'
+              instructions: 'First-touch URL for the session (where UTMs were first seen).'
+              read_only: true
+          -
+            handle: utm_source
+            field:
+              type: text
+              display: 'UTM Source'
+              read_only: true
+              listable: true
+          -
+            handle: utm_medium
+            field:
+              type: text
+              display: 'UTM Medium'
+              read_only: true
+          -
+            handle: utm_campaign
+            field:
+              type: text
+              display: 'UTM Campaign'
+              read_only: true
+              listable: true
+          -
+            handle: utm_content
+            field:
+              type: text
+              display: 'UTM Content'
+              read_only: true
+          -
+            handle: utm_term
+            field:
+              type: text
+              display: 'UTM Term'
+              read_only: true
+          -
+            handle: gclid
+            field:
+              type: text
+              display: 'Google Click ID'
+              read_only: true
+      -
         display: Meta
         fields:
           -

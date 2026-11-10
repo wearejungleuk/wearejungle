@@ -56,3 +56,59 @@ tabs:
               placeholder: 'Your Message'
               type: textarea
               display: Message
+          -
+            handle: source_url
+            field:
+              type: text
+              input_type: hidden
+              display: 'Source URL'
+              hide_display: true
+          -
+            handle: landing_url
+            field:
+              type: text
+              input_type: hidden
+              display: 'Landing URL'
+              hide_display: true
+          -
+            handle: utm_source
+            field:
+              type: text
+              input_type: hidden
+              display: 'UTM Source'
+              hide_display: true
+          -
+            handle: utm_medium
+            field:
+              type: text
+              input_type: hidden
+              display: 'UTM Medium'
+              hide_display: true
+          -
+            handle: utm_campaign
+            field:
+              type: text
+              input_type: hidden
+              display: 'UTM Campaign'
+              hide_display: true
+          -
+            handle: utm_content
+            field:
+              type: text
+              input_type: hidden
+              display: 'UTM Content'
+              hide_display: true
+          -
+            handle: utm_term
+            field:
+              type: text
+              input_type: hidden
+              display: 'UTM Term'
+              hide_display: true
+          -
+            handle: gclid
+            field:
+              type: text
+              input_type: hidden
+              display: 'Google Click ID'
+              hide_display: true

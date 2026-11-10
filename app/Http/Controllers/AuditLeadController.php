@@ -39,6 +39,14 @@ class AuditLeadController extends Controller
             'url' => 'required|url|max:500',
             'marketing_budget' => 'required|string',
             'cf-turnstile-response' => 'required|string',
+            'source_url' => 'nullable|string|max:2000',
+            'landing_url' => 'nullable|string|max:2000',
+            'utm_source' => 'nullable|string|max:255',
+            'utm_medium' => 'nullable|string|max:255',
+            'utm_campaign' => 'nullable|string|max:255',
+            'utm_content' => 'nullable|string|max:255',
+            'utm_term' => 'nullable|string|max:255',
+            'gclid' => 'nullable|string|max:255',
         ]);
 
         if (! $this->validateTurnstile($validated['cf-turnstile-response'], $request->ip())) {
@@ -451,6 +459,14 @@ class AuditLeadController extends Controller
                 'ip_address' => $ip,
                 'submitted_at' => now()->toIso8601String(),
                 'webhook_sent' => true,
+                'source_url' => $validated['source_url'] ?? null,
+                'landing_url' => $validated['landing_url'] ?? null,
+                'utm_source' => $validated['utm_source'] ?? null,
+                'utm_medium' => $validated['utm_medium'] ?? null,
+                'utm_campaign' => $validated['utm_campaign'] ?? null,
+                'utm_content' => $validated['utm_content'] ?? null,
+                'utm_term' => $validated['utm_term'] ?? null,
+                'gclid' => $validated['gclid'] ?? null,
             ])
             ->save();
 
