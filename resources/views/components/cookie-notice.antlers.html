@@ -2,41 +2,52 @@
 <div id="cookie-notice" class="relative z-[999] font-body">
     <div class="fixed bottom-4 left-4 right-4 sm:left-auto sm:right-6 sm:bottom-6 sm:max-w-md w-auto bg-brand-secondary text-black border-[3px] border-black rounded-[20px] p-6 md:p-8 shadow-[6px_6px_0_0_rgba(0,0,0,1)]">
 
-        <p class="text-base md:text-lg uppercase font-heading mb-2">This site uses cookies</p>
-        <p class="text-xs md:text-sm leading-relaxed mb-4">
-            We use cookies to make the site work, understand how it is used, and measure our ads. Choose which you allow, or use the buttons below.
-        </p>
+        <div data-cookie-notice-compact>
+            <p class="text-base md:text-lg uppercase font-heading mb-2">This site uses cookies</p>
+            <p class="text-xs md:text-sm leading-relaxed mb-4">
+                We use cookies to make the site work, understand how it is used, and measure our ads. Accept all, reject non-essential, or choose which you allow.
+            </p>
 
-        <ul class="flex flex-col gap-2 mb-4">
-            {{ consent_groups }}
-                <li class="flex items-start gap-2">
-                    <input
-                        id="group-{{ handle }}"
-                        name="group-{{ handle }}"
-                        type="checkbox"
-                        {{ if handle == 'necessary' }}checked disabled{{ elseif enable_by_default }}checked{{ /if }}
-                        class="mt-0.5 h-4 w-4 shrink-0 appearance-none rounded-md border-[2px] border-black bg-white cursor-pointer relative
-                               checked:bg-brand-primary checked:border-black
-                               checked:after:content-['✓'] checked:after:absolute checked:after:inset-0 checked:after:flex checked:after:items-center checked:after:justify-center checked:after:text-white checked:after:text-xs checked:after:font-bold
-                               focus:outline-none focus:ring-2 focus:ring-brand-primary focus:ring-offset-2 focus:ring-offset-brand-secondary
-                               disabled:opacity-70 disabled:cursor-not-allowed"
-                    >
-                    <div class="flex flex-col">
-                        <label for="group-{{ handle }}" class="font-heading uppercase text-xs md:text-sm leading-tightest cursor-pointer select-none">
-                            {{ name }}
-                        </label>
-                        {{ if description }}
-                            <span class="text-[11px] md:text-xs mt-0.5 leading-snug select-none">{{ description }}</span>
-                        {{ /if }}
-                    </div>
-                </li>
-            {{ /consent_groups }}
-        </ul>
+            <div class="grid grid-cols-2 gap-2">
+                <button type="button" data-accept-all class="cookie-notice-button">Accept all</button>
+                <button type="button" data-reject-all class="cookie-notice-button">Reject all</button>
+                <button type="button" data-manage-preferences class="cookie-notice-button col-span-2">Manage preferences</button>
+            </div>
+        </div>
 
-        <div class="grid grid-cols-2 gap-2">
-            <button type="button" data-accept-all class="cookie-notice-button">Accept all</button>
-            <button type="button" data-reject-all class="cookie-notice-button">Reject all</button>
-            <button type="button" data-save-preferences class="cookie-notice-button col-span-2">Save preferences</button>
+        <div data-cookie-notice-expanded hidden>
+            <p class="text-base md:text-lg uppercase font-heading mb-2">Cookie preferences</p>
+            <p class="text-xs md:text-sm leading-relaxed mb-4">
+                Choose which cookies you are happy for us to use. Necessary cookies are always on.
+            </p>
+
+            <ul class="flex flex-col gap-2 mb-4">
+                {{ consent_groups }}
+                    <li class="flex items-start gap-2">
+                        <input
+                            id="group-{{ handle }}"
+                            name="group-{{ handle }}"
+                            type="checkbox"
+                            {{ if handle == 'necessary' }}checked disabled{{ elseif enable_by_default }}checked{{ /if }}
+                            class="mt-0.5 h-4 w-4 shrink-0 appearance-none rounded-md border-[2px] border-black bg-white cursor-pointer relative
+                                   checked:bg-brand-primary checked:border-black
+                                   checked:after:content-['✓'] checked:after:absolute checked:after:inset-0 checked:after:flex checked:after:items-center checked:after:justify-center checked:after:text-white checked:after:text-xs checked:after:font-bold
+                                   focus:outline-none focus:ring-2 focus:ring-brand-primary focus:ring-offset-2 focus:ring-offset-brand-secondary
+                                   disabled:opacity-70 disabled:cursor-not-allowed"
+                        >
+                        <div class="flex flex-col">
+                            <label for="group-{{ handle }}" class="font-heading uppercase text-xs md:text-sm leading-tightest cursor-pointer select-none">
+                                {{ name }}
+                            </label>
+                            {{ if description }}
+                                <span class="text-[11px] md:text-xs mt-0.5 leading-snug select-none">{{ description }}</span>
+                            {{ /if }}
+                        </div>
+                    </li>
+                {{ /consent_groups }}
+            </ul>
+
+            <button type="button" data-save-preferences class="cookie-notice-button w-full">Save preferences</button>
         </div>
 
         <p class="text-[10px] mt-3 opacity-70">You can always change your preferences later.</p>
@@ -46,8 +57,15 @@
 <script>
     document.addEventListener('DOMContentLoaded', () => {
         const widget = document.getElementById('cookie-notice')
+        const compact = widget.querySelector('[data-cookie-notice-compact]')
+        const expanded = widget.querySelector('[data-cookie-notice-expanded]')
 
         window.CookieNotice.boot(widget, JSON.parse('{{ config | to_json }}'))
+
+        widget.querySelector('[data-manage-preferences]').addEventListener('click', () => {
+            compact.hidden = true
+            expanded.hidden = false
+        })
 
         const setAllAndSave = (value) => {
             widget.querySelectorAll('input[name^="group-"]').forEach((input) => {
