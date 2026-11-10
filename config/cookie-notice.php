@@ -49,13 +49,13 @@ return [
             'name' => 'Analytics',
             'handle' => 'analytics',
             'description' => 'Help us understand how visitors use the site so we can improve it.',
-            'enable_by_default' => true,
+            'enable_by_default' => false,
         ],
         [
             'name' => 'Advertising',
             'handle' => 'advertising',
             'description' => 'Measure the performance of our ad campaigns and show relevant ads.',
-            'enable_by_default' => true,
+            'enable_by_default' => false,
         ],
     ],
 
