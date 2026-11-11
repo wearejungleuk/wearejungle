@@ -620,7 +620,7 @@ default:
   status_code: '301'
   is_active: true
 - id: 350a0447-9f48-4266-b56b-9f2777604cce
-  source_url: /free-website-audit/status/
+  source_url: /free-website-audit/status
   target_url: /contact
   status_code: '301'
   is_active: true
