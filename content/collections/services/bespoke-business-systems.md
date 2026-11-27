@@ -50,7 +50,7 @@ page_builder:
             text: 'It takes the place of the CRM, the spreadsheets and the project and job tracking tools you have outgrown, and it is designed and built by our in-house team in Portsmouth, Hampshire.'
     cta_title: 'Book a Discovery Call'
     book_appointment: true
-    cta_classes: button--primary
+    cta_classes: button--secondary
     type: services_hero
     enabled: true
   -
@@ -310,25 +310,11 @@ page_builder:
     enabled: true
     book_appointment: false
   -
-    id: bbs_projects_01
+    id: bbs_projects_rmi
     above_title: 'Our Work'
     above_title_variant: above-title--secondary
-    title: 'Bespoke Systems We Have Built'
+    title: 'RMI Property Partners: Property Management Platform'
     body:
-      -
-        type: paragraph
-        content:
-          -
-            type: text
-            text: 'Every system starts with a business that has outgrown its tools. Here are two we have built and one we are building now.'
-      -
-        type: heading
-        attrs:
-          level: 3
-        content:
-          -
-            type: text
-            text: 'RMI Property Partners: property management platform'
       -
         type: paragraph
         content:
@@ -347,40 +333,15 @@ page_builder:
           -
             type: text
             text: "RMI's clients now get a regular, measurable view of the condition of their buildings, so they can prioritise maintenance and budget ahead for future works."
-      -
-        type: heading
-        attrs:
-          level: 3
-        content:
-          -
-            type: text
-            text: 'Charity management system (in development)'
-      -
-        type: paragraph
-        content:
-          -
-            type: text
-            text: 'We are building an internal management system for a charity, bringing volunteer management, fundraising, compliance and ambassador engagement into one platform.'
-      -
-        type: paragraph
-        content:
-          -
-            type: text
-            text: 'It replaces multiple spreadsheets with a single source of information. Automated alerts will tell the team when checks and certifications are close to expiry, and ambassadors will receive updates showing the impact of their involvement.'
-      -
-        type: paragraph
-        content:
-          -
-            type: text
-            text: 'The aim is less time on admin and more time for the people and communities the charity supports.'
-      -
-        type: heading
-        attrs:
-          level: 3
-        content:
-          -
-            type: text
-            text: 'Chompr: ordering and loyalty platform'
+    image_position: ''
+    type: prose_section
+    enabled: true
+  -
+    id: bbs_projects_chompr
+    above_title: 'Our Work'
+    above_title_variant: above-title--secondary
+    title: 'Chompr: Ordering and Loyalty Platform'
+    body:
       -
         type: paragraph
         content:
@@ -399,6 +360,7 @@ page_builder:
           -
             type: text
             text: 'Because ordering and loyalty data sit together, a café can see buying habits, visit frequency and how rewards are used. Unlike third-party ordering platforms, the business keeps its own customer data and its own brand.'
+    image_position: ''
     type: prose_section
     enabled: true
   -
@@ -433,7 +395,7 @@ page_builder:
             text: 'Customer and contact management is included in every plan, starting with Launch at £4,750 + VAT setup and £250 a month + VAT.'
     cta: 'https://calendly.com/wearejungle/introduction-meeting'
     cta_title: 'Book a Discovery Call'
-    cta_variant: button--primary
+    cta_variant: button--secondary
     type: prose_section
     enabled: true
   -
