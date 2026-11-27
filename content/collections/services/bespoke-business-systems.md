@@ -333,7 +333,8 @@ page_builder:
           -
             type: text
             text: "RMI's clients now get a regular, measurable view of the condition of their buildings, so they can prioritise maintenance and budget ahead for future works."
-    image_position: ''
+    image: rmi-portal-dashboard.jpg
+    image_position: left
     type: prose_section
     enabled: true
   -
@@ -360,7 +361,8 @@ page_builder:
           -
             type: text
             text: 'Because ordering and loyalty data sit together, a café can see buying habits, visit frequency and how rewards are used. Unlike third-party ordering platforms, the business keeps its own customer data and its own brand.'
-    image_position: ''
+    image: chompr-dashbaord.jpg
+    image_position: right
     type: prose_section
     enabled: true
   -
