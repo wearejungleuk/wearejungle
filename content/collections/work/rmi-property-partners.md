@@ -217,5 +217,11 @@ page_builder:
     type: cta_block
     enabled: true
 updated_by: 58fc95e0-3fe5-49b8-aa57-e8aa20e69afa
-updated_at: 1796150400
+updated_at: 1795773919
+hero_image: rmi-hero.jpg
+screenshot_1: rmi-score.jpg
+screenshot_2: rmi-passport.jpg
+preview_image: rmi-hero.jpg
+card_image_2: rmi-scaffolding-banner-1.webp
+preview_background_image: rmi-scaffolding-banner-1.webp
 ---

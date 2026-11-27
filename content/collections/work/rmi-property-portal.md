@@ -216,5 +216,11 @@ page_builder:
     type: cta_block
     enabled: true
 updated_by: 58fc95e0-3fe5-49b8-aa57-e8aa20e69afa
-updated_at: 1795696234
+updated_at: 1795774013
+hero_image: rmi-portal-ocean-court.jpg
+screenshot_1: rmi-portal-audit.jpg
+screenshot_2: rmi-portal-dashboard.jpg
+preview_image: rmi-portal-audit.jpg
+preview_background_image: ocean-court-hero-1-1.jpg
+card_image_2: ocean-court-hero-1.jpg
 ---

@@ -206,4 +206,10 @@ page_builder:
     illustration: julius-ipad.svg
     type: cta_block
     enabled: true
+updated_by: 58fc95e0-3fe5-49b8-aa57-e8aa20e69afa
+updated_at: 1795774111
+hero_image: chompr-dashbaord.jpg
+preview_image: chompr-dashbaord.jpg
+preview_background_image: coffee-pastry-pass.jpg
+card_image_2: coffee-pastry-pass.jpg
 ---

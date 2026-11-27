@@ -53,6 +53,8 @@ page_builder:
     cta_classes: button--secondary
     type: services_hero
     enabled: true
+    book_appointment_2: false
+    dynamic_location: false
   -
     id: bbs_problem_01
     above_title: 'Sound Familiar?'
@@ -333,10 +335,11 @@ page_builder:
           -
             type: text
             text: "RMI's clients now get a regular, measurable view of the condition of their buildings, so they can prioritise maintenance and budget ahead for future works."
-    image: rmi-portal-dashboard.jpg
+    image: rmi-scaffolding-banner-1.webp
     image_position: left
     type: prose_section
     enabled: true
+    white_panel: false
   -
     id: bbs_projects_chompr
     above_title: 'Our Work'
@@ -361,10 +364,11 @@ page_builder:
           -
             type: text
             text: 'Because ordering and loyalty data sit together, a café can see buying habits, visit frequency and how rewards are used. Unlike third-party ordering platforms, the business keeps its own customer data and its own brand.'
-    image: chompr-dashbaord.jpg
+    image: coffee-shop.jpg
     image_position: right
     type: prose_section
     enabled: true
+    white_panel: false
   -
     id: bbs_crm_01
     above_title: 'Bespoke CRM'
@@ -400,6 +404,9 @@ page_builder:
     cta_variant: button--secondary
     type: prose_section
     enabled: true
+    image: crm.jpg
+    image_position: left
+    white_panel: false
   -
     id: bbs_process_01
     above_title: 'How It Works'
@@ -809,6 +816,7 @@ page_builder:
     white_panel: true
     type: prose_section
     enabled: true
+    image_position: left
   -
     id: bbs_industries_01
     above_title: 'Who We Build For'
@@ -1019,7 +1027,7 @@ sitemap_priority: '0.8'
 sitemap_changefreq: monthly
 override_twitter_settings: false
 updated_by: 58fc95e0-3fe5-49b8-aa57-e8aa20e69afa
-updated_at: 1784028166
+updated_at: 1795775384
 icon: bespoke-business-systems.svg
 card_image: bespoke-business-solutions.jpg
 ---

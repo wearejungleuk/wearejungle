@@ -227,4 +227,10 @@ page_builder:
     illustration: julius-ipad.svg
     type: cta_block
     enabled: true
+updated_by: 58fc95e0-3fe5-49b8-aa57-e8aa20e69afa
+updated_at: 1795773522
+hero_image: chompr-hero.jpg
+screenshot_1: chompr-features.jpg
+screenshot_2: chompr-processing.jpg
+preview_image: counter-handover-food.jpg
 ---
