@@ -95,7 +95,7 @@ page_builder:
       - c6598d61-88d6-4d30-8dc7-41f8dd354acd
     cta: /contact
     cta_title: 'Start a project'
-    cta_classes: button--primary
+    cta_classes: button--secondary
     type: work_carousel
     enabled: true
   -

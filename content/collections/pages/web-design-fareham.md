@@ -94,7 +94,7 @@ page_builder:
       - 3a1c9e7d-4b6f-4a20-9c2e-1e91ad7ec001
     cta: /contact
     cta_title: 'Start a project'
-    cta_classes: button--primary
+    cta_classes: button--secondary
     type: work_carousel
     enabled: true
     book_appointment: false
