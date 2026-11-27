@@ -1440,10 +1440,10 @@ fields:
                   handle: above_title
                   field:
                     type: text
-                    display: 'Above Title (h1)'
+                    display: 'Above Title (eyebrow label)'
                     validate:
                       - required
-                    instructions: 'Renders as the page h1 - keep it short and SEO-focused (e.g. include a location like "Portsmouth" if relevant).'
+                    instructions: 'Small eyebrow label above the main headline. Renders as plain text (span). Good place for a short location cue like "Portsmouth" when relevant.'
                 -
                   handle: above_title_variant
                   field:
@@ -1458,8 +1458,8 @@ fields:
                   handle: title
                   field:
                     type: text
-                    display: 'Title (h2)'
-                    instructions: 'The large hero headline. Renders as an h2 - the small above title above it is the h1.'
+                    display: 'Title (h1)'
+                    instructions: 'The large hero headline. Renders as the page h1 - lead with the primary search term for the page.'
                 -
                   handle: text
                   field:
