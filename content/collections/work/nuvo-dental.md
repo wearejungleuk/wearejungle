@@ -1,5 +1,6 @@
 ---
 id: d8f7c2a5-6b4e-4913-ae2c-5f91d073bc8e
+published: false
 blueprint: work
 title: 'Nuvo Dental'
 meta_title: 'Nuvo Dental - Bespoke Statamic Website | We Are Jungle'
@@ -33,13 +34,13 @@ overview_body:
     content:
       -
         type: text
-        text: "Nuvo Dental is an independent dental group of five practices across Plymouth, Dawlish, Warwick, Birmingham and Camborne, caring for patients since 1978. They came to us with a sprawl of separate practice sites, a growing treatment list and a brief to bring the whole thing into one site, one brand and one admin they could run themselves."
+        text: 'Nuvo Dental is an independent dental group of five practices across Plymouth, Dawlish, Warwick, Birmingham and Camborne, caring for patients since 1978. They came to us with a sprawl of separate practice sites, a growing treatment list and a brief to bring the whole thing into one site, one brand and one admin they could run themselves.'
   -
     type: paragraph
     content:
       -
         type: text
-        text: "We designed and built a fully bespoke website on "
+        text: 'We designed and built a fully bespoke website on '
       -
         type: text
         marks:
@@ -95,19 +96,19 @@ what_we_did_body:
     content:
       -
         type: text
-        text: "The brief asked for consolidation and we started with the navigation. The old mega menus were fixed-width and bursting at the seams. We rebuilt Locations and Treatments to span the full width of the browser, with each location in the menu showing its top treatments pulled live from the content collection, a Meet the Team / Finance / Contact sub-nav alongside and a Book an Appointment prompt bar across the bottom. A new practice appears in the menu the moment it is added in the admin."
+        text: 'The brief asked for consolidation and we started with the navigation. The old mega menus were fixed-width and bursting at the seams. We rebuilt Locations and Treatments to span the full width of the browser, with each location in the menu showing its top treatments pulled live from the content collection, a Meet the Team / Finance / Contact sub-nav alongside and a Book an Appointment prompt bar across the bottom. A new practice appears in the menu the moment it is added in the admin.'
   -
     type: paragraph
     content:
       -
         type: text
-        text: "The treatment pages are the body of the site. Every page is composed from the same block library with a hero, an editorial intro, a Why Choose Nuvo section, process steps, a suitability block, FAQs and a final call to action. The layouts flex to the content, so a three-step process renders as a three-column grid rather than a lonely slide in a four-card carousel, and a page with three Why Choose cards adapts the same way. One library, 28 treatments, one coherent reading rhythm."
+        text: 'The treatment pages are the body of the site. Every page is composed from the same block library with a hero, an editorial intro, a Why Choose Nuvo section, process steps, a suitability block, FAQs and a final call to action. The layouts flex to the content, so a three-step process renders as a three-column grid rather than a lonely slide in a four-card carousel, and a page with three Why Choose cards adapts the same way. One library, 28 treatments, one coherent reading rhythm.'
   -
     type: paragraph
     content:
       -
         type: text
-        text: "The locations ecosystem is fully content-driven. Practices can be reordered from the admin, their order of appearance follows through the mega menu, the locations index and the home page, and a new practice can go live without anyone touching a template. The booking modal picks up every practice automatically and routes the user to the right booking link, which also keeps the headline promise of a two-click booking from the home page and a one-click booking from a practice page honest."
+        text: 'The locations ecosystem is fully content-driven. Practices can be reordered from the admin, their order of appearance follows through the mega menu, the locations index and the home page, and a new practice can go live without anyone touching a template. The booking modal picks up every practice automatically and routes the user to the right booking link, which also keeps the headline promise of a two-click booking from the home page and a one-click booking from a practice page honest.'
   -
     type: paragraph
     content:
@@ -153,13 +154,13 @@ result_body:
     content:
       -
         type: text
-        text: "Nuvo Dental now has a bespoke website that reads as one brand across five practices, with navigation that flexes to the group as it grows, treatment pages that compose from a shared block library and a booking flow short enough to count on one hand. The admin is tuned to the shape of the business, so the team add treatments, reorder practices and update team members without a developer in the loop."
+        text: 'Nuvo Dental now has a bespoke website that reads as one brand across five practices, with navigation that flexes to the group as it grows, treatment pages that compose from a shared block library and a booking flow short enough to count on one hand. The admin is tuned to the shape of the business, so the team add treatments, reorder practices and update team members without a developer in the loop.'
   -
     type: paragraph
     content:
       -
         type: text
-        text: "The structure is built for the next decade. A sixth practice can be added with a tick box in the admin and will take its place in the mega menu, the locations index, the home page and the booking modal automatically. New treatments drop into the same block library and inherit the full page without anyone rebuilding anything. Built to grow."
+        text: 'The structure is built for the next decade. A sixth practice can be added with a tick box in the admin and will take its place in the mega menu, the locations index, the home page and the booking modal automatically. New treatments drop into the same block library and inherit the full page without anyone rebuilding anything. Built to grow.'
 result_cards:
   -
     id: nuvo_rc1
@@ -216,4 +217,6 @@ page_builder:
     illustration: julius-ipad.svg
     type: cta_block
     enabled: true
+updated_by: 58fc95e0-3fe5-49b8-aa57-e8aa20e69afa
+updated_at: 1795777649
 ---
