@@ -885,48 +885,56 @@ page_builder:
         card_text: 'A single view of clients, campaigns, retainers, deliverables and time - so you can focus on the work, not the admin around it.'
         type: new_set
         enabled: true
+        fa_icon: bullhorn
       -
         id: bbs_ind_02
         heading: 'Professional Services'
         card_text: 'Bring clients, matters, documents and communication into one place - with the reporting your partners actually want to see.'
         type: new_set
         enabled: true
+        fa_icon: briefcase
       -
         id: bbs_ind_03
         heading: Recruitment
         card_text: 'Manage candidates, roles, clients and placements together, with the pipeline visibility to know where every deal really is.'
         type: new_set
         enabled: true
+        fa_icon: user-tie
       -
         id: bbs_ind_04
         heading: Manufacturing
         card_text: "Track jobs from quote through to delivery, manage the shop floor and give your office team real-time visibility of what's happening."
         type: new_set
         enabled: true
+        fa_icon: industry
       -
         id: bbs_ind_05
         heading: Healthcare
         card_text: 'Manage patients, appointments, records and workflows securely - built around clinical governance, not shoe-horned into it.'
         type: new_set
         enabled: true
+        fa_icon: stethoscope
       -
         id: bbs_ind_06
         heading: Trades
         card_text: 'Schedule jobs, manage teams on the road, capture site information and get invoices out - all from one place, on any device.'
         type: new_set
         enabled: true
+        fa_icon: helmet-safety
       -
         id: bbs_ind_07
         heading: Consultancies
         card_text: 'Manage engagements, deliverables, utilisation and reporting - with the flexibility your delivery model actually needs.'
         type: new_set
         enabled: true
+        fa_icon: handshake
       -
         id: bbs_ind_08
         heading: 'Something Else?'
         card_text: 'If your industry is not on this list, that is a good reason to talk to us. Bespoke means we build around your business, whatever you do.'
         type: new_set
         enabled: true
+        fa_icon: circle-question
     type: feature_cards
     enabled: true
     book_appointment: false
