@@ -1,6 +1,5 @@
 ---
 id: d8f7c2a5-6b4e-4913-ae2c-5f91d073bc8e
-published: false
 blueprint: work
 title: 'Nuvo Dental'
 meta_title: 'Nuvo Dental - Bespoke Statamic Website | We Are Jungle'
@@ -220,7 +219,7 @@ page_builder:
 hero_image: nuvo-hero.jpg
 screenshot_1: blogs.jpg
 updated_by: 58fc95e0-3fe5-49b8-aa57-e8aa20e69afa
-updated_at: 1795781243
+updated_at: 1796154965
 preview_image: nuvo-hero.jpg
 preview_background_image: dental-scan-4.jpg
 card_image_2: dental-scan-4.jpg
