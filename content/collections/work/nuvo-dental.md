@@ -217,6 +217,11 @@ page_builder:
     illustration: julius-ipad.svg
     type: cta_block
     enabled: true
+hero_image: nuvo-hero.jpg
+screenshot_1: blogs.jpg
 updated_by: 58fc95e0-3fe5-49b8-aa57-e8aa20e69afa
-updated_at: 1795777649
+updated_at: 1795781243
+preview_image: nuvo-hero.jpg
+preview_background_image: dental-scan-4.jpg
+card_image_2: dental-scan-4.jpg
 ---
