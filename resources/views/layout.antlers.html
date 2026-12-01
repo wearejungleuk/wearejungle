@@ -153,7 +153,7 @@
     <script src="https://challenges.cloudflare.com/turnstile/v0/api.js?onload=wjTurnstileReady&render=explicit" async defer data-cfasync="false"></script>
 </head>
 <body data-site-handle="{{ site:handle }}"
-      class="{{ if environment == 'local'}}debug-screens{{ /if }} bg-brand-primary"
+      class="{{ if environment == 'local'}}debug-screens{{ /if }} bg-brand-primary overflow-x-clip"
 >
 
 {{ aardvark-seo:body }}
