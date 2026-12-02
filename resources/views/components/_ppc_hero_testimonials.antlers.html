@@ -1,0 +1,115 @@
+{{# Three fixed client quotes used on the Google Ads landing pages. Visual pattern mirrors the main reviews slider block (_reviews.antlers.html) so the hero testimonials read as the same component. Quotes + images lifted from the reviews block on the web-design service page (Jo Hilder, Collette Whiting, Cameron Brew). If the Google Business Profile picks up a rating, surface it via {{ brand:google_rating }} and {{ brand:google_review_count }} (optional). #}}
+<section
+        x-data
+        x-init="
+const sw = new Swiper($refs.ppcReviewsSlider, {
+  slidesPerView: 1,
+  spaceBetween: 16,
+  loop: false,
+  speed: 600,
+  navigation: {
+    nextEl: $refs.ppcReviewsNext,
+    prevEl: $refs.ppcReviewsPrev,
+  },
+  breakpoints: {
+    568: { slidesPerView: 2, spaceBetween: 20 },
+    768: { slidesPerView: 2.5, spaceBetween: 24 },
+    992: { slidesPerView: 3, spaceBetween: 24 },
+  },
+  on: {
+    init() { updatePpcReviewsBtns(this) },
+    slideChange() { updatePpcReviewsBtns(this) }
+  }
+});
+function updatePpcReviewsBtns(s) {
+  const prev = $refs.ppcReviewsPrev;
+  const next = $refs.ppcReviewsNext;
+  prev.disabled = s.isBeginning;
+  next.disabled = s.isEnd;
+  prev.classList.toggle('opacity-50', s.isBeginning);
+  next.classList.toggle('opacity-50', s.isEnd);
+  prev.classList.toggle('cursor-not-allowed', s.isBeginning);
+  next.classList.toggle('cursor-not-allowed', s.isEnd);
+}"
+        class="mt-12 lg:mt-16"
+>
+    {{ if brand:google_rating && brand:google_review_count }}
+        <div class="flex items-center justify-center gap-3 mb-6 text-white/90 js-fade-up">
+            <div class="flex items-center gap-1 text-brand-secondary text-[14px]">
+                <i class="fa-sharp fa-solid fa-star"></i>
+                <i class="fa-sharp fa-solid fa-star"></i>
+                <i class="fa-sharp fa-solid fa-star"></i>
+                <i class="fa-sharp fa-solid fa-star"></i>
+                <i class="fa-sharp fa-solid fa-star"></i>
+            </div>
+            <p class="text-[13px] lg:text-[14px] tracking-wide">
+                <span class="font-heading">{{ brand:google_rating }}</span>
+                from {{ brand:google_review_count }} Google reviews
+            </p>
+        </div>
+    {{ /if }}
+
+    <div class="swiper !overflow-visible js-fade-up" x-ref="ppcReviewsSlider">
+        <div class="swiper-wrapper">
+            <div class="swiper-slide !h-auto rounded-[20px] group p-8 bg-brand-dark-blue">
+                <div class="flex gap-4 items-center">
+                    {{ asset url="assets::1729850693593.jpeg" }}
+                        <div class="overflow-hidden rounded-full mb-0 relative w-[70px] h-[70px] min-w-[70px] min-h-[70px]">
+                            <img src="{{ url }}" alt="Jo Hilder" loading="lazy" class="w-full h-full object-center object-cover">
+                        </div>
+                    {{ /asset }}
+                    <div>
+                        <p class="font-heading uppercase text-[16px] lg:text-[18px]">Jo Hilder</p>
+                        <p>MRG Effitas</p>
+                    </div>
+                </div>
+                <div class="my-6">
+                    <p>Working with We Are Jungle on the MRG Effitas website was a great experience. From briefing to completion the team was friendly, creative and efficient.</p>
+                </div>
+            </div>
+            <div class="swiper-slide !h-auto rounded-[20px] group p-8 bg-brand-dark-blue">
+                <div class="flex gap-4 items-center">
+                    {{ asset url="assets::collette.jpg" }}
+                        <div class="overflow-hidden rounded-full mb-0 relative w-[70px] h-[70px] min-w-[70px] min-h-[70px]">
+                            <img src="{{ url }}" alt="Collette Whiting" loading="lazy" class="w-full h-full object-center object-cover">
+                        </div>
+                    {{ /asset }}
+                    <div>
+                        <p class="font-heading uppercase text-[16px] lg:text-[18px]">Collette Whiting</p>
+                        <p>Owner, Delta-Xero</p>
+                    </div>
+                </div>
+                <div class="my-6">
+                    <p>The end result is a website that feels far more aligned with who we are today as a company, cleaner, more professional, easier to navigate and much stronger from both a branding and customer experience perspective.</p>
+                </div>
+            </div>
+            <div class="swiper-slide !h-auto rounded-[20px] group p-8 bg-brand-dark-blue">
+                <div class="flex gap-4 items-center">
+                    {{ asset url="assets::screenshot-2025-01-22-at-11.46.21-520x650.jpg" }}
+                        <div class="overflow-hidden rounded-full mb-0 relative w-[70px] h-[70px] min-w-[70px] min-h-[70px]">
+                            <img src="{{ url }}" alt="Cameron Brew" loading="lazy" class="w-full h-full object-center object-cover">
+                        </div>
+                    {{ /asset }}
+                    <div>
+                        <p class="font-heading uppercase text-[16px] lg:text-[18px]">Cameron Brew</p>
+                        <p>South Coast Rx Physiotherapy</p>
+                    </div>
+                </div>
+                <div class="my-6">
+                    <p>Both Brad and Kay went above and beyond in their support for us and ensured that the final version of the website represented exactly the feel we were going for. We could not recommend We Are Jungle highly enough.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="flex mt-6 lg:mt-8 js-fade-up">
+        <div class="arrows flex items-center gap-2 ml-auto">
+            <button x-ref="ppcReviewsPrev" class="arrow-prev w-[50px] h-[50px] text-black bg-brand-secondary border-[2px] border-black rounded-[12px]">
+                <i class="fa-sharp fa-regular fa-chevron-left"></i>
+            </button>
+            <button x-ref="ppcReviewsNext" class="arrow-next w-[50px] h-[50px] text-black bg-brand-secondary border-[2px] border-black rounded-[12px]">
+                <i class="fa-sharp fa-regular fa-chevron-right"></i>
+            </button>
+        </div>
+    </div>
+</section>

@@ -1,0 +1,82 @@
+{{# Short inline enquiry form rendered in the services_hero right column when inline_form is on. Posts to the shared ppc_design_form endpoint (same inbox as the Send-us-your-brief block lower on the page). Five visible fields (name, email, phone, budget, optional message) plus hidden source_url and a Turnstile slot picked up by the global renderer in layout.antlers.html. On success Statamic redirects to /thank-you, which the GTM trigger already watches for. Static caching is disabled on /website-design-* URLs, so the CSRF token is always fresh and no nocache wrapper is needed. #}}
+<div class="bg-white text-black rounded-[24px] border-[3px] border-black p-6 lg:p-8 shadow-xl">
+    {{ if heading }}
+        <p class="font-heading uppercase text-[20px] lg:text-[22px] leading-tightest mb-5">{{ heading }}</p>
+    {{ /if }}
+
+    {{ form:create in="ppc_design_form" redirect="/thank-you" error_redirect="{{ current_url }}#hero-form" id="hero-form" class="space-y-3" }}
+
+        {{ if errors }}
+            <div class="text-[13px] text-red-600 bg-red-50 border border-red-200 rounded-md px-3 py-2">
+                {{ errors }}
+                    <p>{{ value }}</p>
+                {{ /errors }}
+            </div>
+        {{ /if }}
+
+        {{# Site's inputs.css sets rounded-[0] on input[type=...] via a higher-specificity element+attribute selector, so we need the Tailwind `!` modifier to force the 10px radius here. textarea/select are plain element selectors, so .rounded-[10px] already wins for those without !. Kept consistent so the whole form reads as one unit. #}}
+        <div>
+            <label for="hero-name" class="sr-only">Name</label>
+            <input id="hero-name" name="name" type="text" placeholder="Name" required
+                   class="w-full !rounded-[10px] text-[15px] focus:border-brand-primary">
+        </div>
+        <div>
+            <label for="hero-email" class="sr-only">Email</label>
+            <input id="hero-email" name="email" type="email" placeholder="Email" required
+                   class="w-full !rounded-[10px] text-[15px] focus:border-brand-primary">
+        </div>
+        <div>
+            <label for="hero-phone" class="sr-only">Phone</label>
+            <input id="hero-phone" name="phone" type="tel" placeholder="Phone" required
+                   class="w-full !rounded-[10px] text-[15px] focus:border-brand-primary">
+        </div>
+        <div class="relative">
+            <label for="hero-budget" class="sr-only">Budget</label>
+            <select id="hero-budget" name="budget"
+                    class="w-full appearance-none rounded-[10px] pr-10 text-[15px] bg-white focus:border-brand-primary">
+                <option value="">Rough budget (optional)</option>
+                <option value="4500-7500">£4,500 to £7,500</option>
+                <option value="7500-15000">£7,500 to £15,000</option>
+                <option value="15000-30000">£15,000 to £30,000</option>
+                <option value="30000-plus">£30,000+</option>
+                <option value="unsure">Not sure yet</option>
+            </select>
+            <div class="pointer-events-none absolute right-4 top-1/2 -translate-y-1/2 text-black/60">
+                <i class="fa-sharp fa-solid fa-chevron-down text-[12px]"></i>
+            </div>
+        </div>
+        <div>
+            <label for="hero-message" class="sr-only">Message</label>
+            <textarea id="hero-message" name="message" rows="3" placeholder="Optional. A few lines about what you need."
+                      class="w-full rounded-[10px] text-[15px] focus:border-brand-primary"></textarea>
+        </div>
+
+        {{# Hidden field populated by the small inline script below. Lets the ppc_design_form inbox tell apart which landing page produced each lead. #}}
+        <input type="hidden" name="source_url" value="" data-fill="source_url">
+
+        {{# Honeypot, mirrors the main form_builder. Bots usually fill every input. #}}
+        <input type="text" name="honeypot" class="hidden" tabindex="-1" autocomplete="off">
+
+        <div class="wj-turnstile-slot" data-wj-turnstile-slot data-wj-turnstile-sitekey="{{ config:turnstile:site_key }}"></div>
+
+        <button type="submit" class="button group" data-turnstile-submit disabled>
+            <span>Send enquiry</span>
+        </button>
+
+        <p class="text-[12px] text-black/60 leading-relaxed">
+            By submitting this form, you agree to the
+            <a href="/privacy-policy" class="underline hover:text-brand-primary">Privacy Policy</a>.
+        </p>
+
+    {{ /form:create }}
+</div>
+<script>
+    (function () {
+        try {
+            var form = document.getElementById('hero-form');
+            if (!form) return;
+            var src = form.querySelector('[data-fill="source_url"]');
+            if (src) src.value = window.location.href;
+        } catch (e) {}
+    })();
+</script>

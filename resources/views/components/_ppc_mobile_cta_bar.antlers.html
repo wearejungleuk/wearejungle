@@ -1,0 +1,17 @@
+{{# Mobile-only sticky CTA bar for Google Ads landing pages. Two buttons: Call (tel link, dials the brand number) and Book a call (opens Calendly in a new tab). Hidden from md: up, so desktop visitors use the inline hero form and the Calendly embed instead. #}}
+<div class="fixed bottom-0 left-0 right-0 z-[99999] md:hidden bg-brand-primary border-t-2 border-black p-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] flex gap-2">
+    <a href="tel:{{ brand:number | replace(' ', '') }}"
+       class="button button--secondary flex-1 justify-center !py-3 !text-[14px]"
+       data-ppc-cta="call">
+        <i class="fa-sharp fa-solid fa-phone mr-2"></i>
+        Call
+    </a>
+    <a href="{{ brand:calendly_link }}"
+       target="_blank"
+       rel="noopener"
+       class="button button--secondary flex-1 justify-center !py-3 !text-[14px]"
+       data-ppc-cta="book">
+        <i class="fa-sharp fa-solid fa-calendar-check mr-2"></i>
+        Book a call
+    </a>
+</div>

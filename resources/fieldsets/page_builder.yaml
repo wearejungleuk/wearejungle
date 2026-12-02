@@ -1520,7 +1520,25 @@ fields:
                   field:
                     type: toggle
                     display: 'Dynamic Location (AdWords)'
-                    instructions: 'When on, swaps "Portsmouth" in the h1/h2 for a ?loc= query value (Chichester, Fareham, Gosport, Havant, Waterlooville, Southampton, Winchester). Missing or unlisted values keep "Portsmouth".'
+                    instructions: 'When on, swaps "Portsmouth" in the h1/h2 for a ?loc= query value (Chichester, Fareham, Gosport, Havant, Waterlooville, Southampton, Winchester). Missing or unlisted values keep "Portsmouth". Prefer dedicated per-area URLs over this on Ads landing pages.'
+                -
+                  handle: show_hero_testimonials
+                  field:
+                    type: toggle
+                    display: 'Show testimonial row under hero'
+                    instructions: 'When on, renders three fixed client quotes (Jo Hilder, Collette Whiting, Cameron Brew) directly under the hero CTAs. Used on the Google Ads landing pages.'
+                -
+                  handle: inline_form
+                  field:
+                    type: toggle
+                    display: 'Inline hero form'
+                    instructions: 'When on, the hero switches from centred to a two-column layout: headline + CTAs on the left, a short enquiry form (name, email, phone, budget, optional message) on the right. Posts to the same ppc_design_form inbox as the Send-us-your-brief block below. Used on the Google Ads landing pages.'
+                -
+                  handle: inline_form_heading
+                  field:
+                    type: text
+                    display: 'Inline form heading'
+                    instructions: 'Optional. Small heading above the inline hero form. Defaults to "Get a quote".'
             trust_strip:
               display: 'Trust Strip'
               instructions: 'A row of 4 short trust points, typically placed directly below the hero on a PPC landing page.'

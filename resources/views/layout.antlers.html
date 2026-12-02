@@ -178,5 +178,10 @@
 {{ cookie_notice:widget }}
 {{ scripts:footer_scripts }}
 
+{{# Ads landing pages get a mobile-only sticky Call / Book bar. Scoped by URL prefix because not every hide_site_chrome page wants it (the free audit flow and the maintenance page use hide_site_chrome but don't carry Google Ads traffic). #}}
+{{ if segment_1 | starts_with('website-design-') }}
+    {{ partial:components/ppc_mobile_cta_bar }}
+{{ /if }}
+
 </body>
 </html>

@@ -15,29 +15,65 @@
             {{ if raw_loc == 'winchester' }}{{ loc_town = 'Winchester' }}{{ /if }}
         {{ /if }}
 
-        <div class="text-center max-w-[1020px] mx-auto mb-12 lg:mb-16">
-            {{ if above_title }}
-                <div class="relative z-[10] js-fade-up flex justify-center">
-                    <span class="above-title above-title--secondary">{{ above_title | replace('Portsmouth', loc_town) }}</span>
-                </div>
-            {{ /if }}
-            {{ if title }}
-                <h1 class="font-heading uppercase text-[36px] sm:text-[42px] md:text-[48px] lg:text-[54px] xl:text-[62px] 2xl:text-[68px] leading-none text-white js-fade-up mb-8">{{ title | replace('Portsmouth', loc_town) }}</h1>
-            {{ /if }}
-            {{ if text }}
-                <div class="bard max-w-[820px] mx-auto text-white text-[16px] lg:text-[18px] leading-relaxed mb-10 js-fade-up">{{ text }}</div>
-            {{ /if }}
-            {{ if cta || book_appointment || cta_2 || book_appointment_2 }}
-                <div class="js-fade-up flex flex-wrap gap-3 justify-center items-center">
-                    {{ if cta || book_appointment }}
-                        {{ partial:components/button url="{ cta:url }" title="{ cta_title }" target="{ cta:target }" book_appointment="{ book_appointment }" classes="button--secondary" }}
+        {{ if inline_form }}
+
+            {{# Two-column hero layout used on the Google Ads landing pages. Headline and CTAs on the left, short enquiry form on the right (stacks under the headline on mobile). #}}
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center max-w-[1200px] mx-auto mb-12 lg:mb-16">
+                <div class="lg:col-span-7 text-left">
+                    {{ if above_title }}
+                        <div class="relative z-[10] js-fade-up">
+                            <span class="above-title above-title--secondary">{{ above_title | replace('Portsmouth', loc_town) }}</span>
+                        </div>
                     {{ /if }}
-                    {{ if cta_2 || book_appointment_2 }}
-                        {{ partial:components/button url="{ cta_2:url }" title="{ cta_2_title }" target="{ cta_2:target }" book_appointment="{ book_appointment_2 }" classes="button--light-blue" }}
+                    {{ if title }}
+                        <h1 class="font-heading uppercase text-[36px] sm:text-[42px] md:text-[48px] lg:text-[48px] xl:text-[56px] 2xl:text-[62px] leading-none text-white js-fade-up mb-6">{{ title | replace('Portsmouth', loc_town) }}</h1>
+                    {{ /if }}
+                    {{ if text }}
+                        <div class="bard text-white text-[16px] lg:text-[18px] leading-relaxed mb-8 js-fade-up">{{ text }}</div>
+                    {{ /if }}
+                    {{ if cta || book_appointment || cta_2 || book_appointment_2 }}
+                        <div class="js-fade-up flex flex-wrap gap-3 items-center">
+                            {{ if cta || book_appointment }}
+                                {{ partial:components/button url="{ cta:url }" title="{ cta_title }" target="{ cta:target }" book_appointment="{ book_appointment }" classes="button--secondary" }}
+                            {{ /if }}
+                            {{ if cta_2 || book_appointment_2 }}
+                                {{ partial:components/button url="{ cta_2:url }" title="{ cta_2_title }" target="{ cta_2:target }" book_appointment="{ book_appointment_2 }" classes="button--light-blue" }}
+                            {{ /if }}
+                        </div>
                     {{ /if }}
                 </div>
-            {{ /if }}
-        </div>
+                <div class="lg:col-span-5 js-fade-up">
+                    {{ partial:components/ppc_hero_form heading="{ inline_form_heading ?? 'Get a quote' }" }}
+                </div>
+            </div>
+
+        {{ else }}
+
+            <div class="text-center max-w-[1020px] mx-auto mb-12 lg:mb-16">
+                {{ if above_title }}
+                    <div class="relative z-[10] js-fade-up flex justify-center">
+                        <span class="above-title above-title--secondary">{{ above_title | replace('Portsmouth', loc_town) }}</span>
+                    </div>
+                {{ /if }}
+                {{ if title }}
+                    <h1 class="font-heading uppercase text-[36px] sm:text-[42px] md:text-[48px] lg:text-[54px] xl:text-[62px] 2xl:text-[68px] leading-none text-white js-fade-up mb-8">{{ title | replace('Portsmouth', loc_town) }}</h1>
+                {{ /if }}
+                {{ if text }}
+                    <div class="bard max-w-[820px] mx-auto text-white text-[16px] lg:text-[18px] leading-relaxed mb-10 js-fade-up">{{ text }}</div>
+                {{ /if }}
+                {{ if cta || book_appointment || cta_2 || book_appointment_2 }}
+                    <div class="js-fade-up flex flex-wrap gap-3 justify-center items-center">
+                        {{ if cta || book_appointment }}
+                            {{ partial:components/button url="{ cta:url }" title="{ cta_title }" target="{ cta:target }" book_appointment="{ book_appointment }" classes="button--secondary" }}
+                        {{ /if }}
+                        {{ if cta_2 || book_appointment_2 }}
+                            {{ partial:components/button url="{ cta_2:url }" title="{ cta_2_title }" target="{ cta_2:target }" book_appointment="{ book_appointment_2 }" classes="button--light-blue" }}
+                        {{ /if }}
+                    </div>
+                {{ /if }}
+            </div>
+
+        {{ /if }}
 
         {{ if mockup_image }}
             <div class="max-w-[1100px] mx-auto js-fade-up  mb-12 lg:mb-20">
@@ -54,6 +90,10 @@
                     </div>
                 </div>
             </div>
+        {{ /if }}
+
+        {{ if show_hero_testimonials }}
+            {{ partial:components/ppc_hero_testimonials }}
         {{ /if }}
 
     </div>

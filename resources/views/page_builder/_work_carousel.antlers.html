@@ -85,11 +85,18 @@
                             {{ /if }}
                             <div class="absolute inset-0" style="background: linear-gradient(to top, rgba(0,0,0,0.75) 0%, rgba(0,0,0,0.2) 50%, transparent 100%)"></div>
                             <div class="absolute bottom-0 left-0 right-0 p-6 lg:p-8">
-                                {{ if title }}
-                                    <h3 class="font-heading uppercase text-[22px] lg:text-[26px] leading-tightest text-white mb-2">{{ title }}</h3>
-                                {{ /if }}
-                                {{ if preview_text }}
-                                    <div class="text-[14px] lg:text-[15px] text-white leading-relaxed line-clamp-2">{{ preview_text }}</div>
+                                {{ if result_heading }}
+                                    {{ if title }}
+                                        <div class="text-[11px] lg:text-[12px] uppercase tracking-[0.18em] text-brand-secondary mb-2">{{ title }}</div>
+                                    {{ /if }}
+                                    <h3 class="font-heading uppercase text-[22px] lg:text-[26px] leading-tightest text-white line-clamp-3">{{ result_heading }}</h3>
+                                {{ else }}
+                                    {{ if title }}
+                                        <h3 class="font-heading uppercase text-[22px] lg:text-[26px] leading-tightest text-white mb-2">{{ title }}</h3>
+                                    {{ /if }}
+                                    {{ if preview_text }}
+                                        <div class="text-[14px] lg:text-[15px] text-white leading-relaxed line-clamp-2">{{ preview_text }}</div>
+                                    {{ /if }}
                                 {{ /if }}
                             </div>
                         </div>
