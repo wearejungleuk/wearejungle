@@ -1,9 +1,9 @@
 ---
 id: 60ef1eb3-c9f9-473c-a06b-30b11229a8e2
 blueprint: page
-title: 'Web Design and Development in Portsmouth'
-meta_title: 'Web Design and Development in Portsmouth | We Are Jungle'
-meta_description: 'Custom websites built around how your business actually works. Portsmouth-based, in-house UK team. Clear pricing from £4,500 + VAT.'
+title: 'Web Design Agency in Portsmouth'
+meta_title: 'Web Design Agency Portsmouth | Website Design | We Are Jungle'
+meta_description: 'Web design agency in Portsmouth and Southsea. Local web designers, founder-led, in-house UK team. Clear fixed quotes from £4,500 + VAT.'
 template: default
 hide_site_chrome: true
 no_index_page: true
@@ -12,21 +12,22 @@ page_builder:
   -
     id: ppc_des_hero
     above_title: 'Portsmouth Web Design'
-    title: 'Web Design and Development in Portsmouth'
+    title: 'Web Design Agency in Portsmouth'
     text:
       -
         type: paragraph
         content:
           -
             type: text
-            text: 'Custom websites built around how your business actually works. Founder-led, in-house UK team. No account managers, no templates, and you own everything at the end.'
+            text: 'Custom website design and development for Portsmouth and Southsea businesses that have outgrown a template. Local web designers and developers, founder-led and in-house. No account managers, no templates, and you own everything at the end.'
     cta: '#contact'
     cta_title: 'Send us your brief'
     book_appointment: false
     cta_2: 'https://calendly.com/wearejungle/introduction-meeting'
     cta_2_title: 'Or book a 30-minute call'
     book_appointment_2: true
-    dynamic_location: true
+    show_hero_testimonials: true
+    inline_form: true
     type: services_hero
     enabled: true
   -
@@ -274,8 +275,8 @@ page_builder:
             text: 'Three recent builds - each with a real business result, not just a screenshot.'
     work:
       - c6598d61-88d6-4d30-8dc7-41f8dd354acd
-      - d1b47741-1ae8-40d1-afd1-c5431c023b5f
-      - 2245d7a2-5d4f-40b8-b027-9f41ad7328dc
+      - b5f6d2a3-7c81-4e92-a3f5-91e2bc83d4f1
+      - 266e758e-6ddb-4eb4-86b8-896b462454e0
     cta: '#contact'
     cta_title: 'Send us your brief'
     book_appointment: false
@@ -389,6 +390,18 @@ page_builder:
     above_title: 'Common Questions'
     title: 'Web design FAQs'
     items:
+      -
+        id: ppc_des_faq_portsmouth_01
+        question: 'Are you based in Portsmouth?'
+        answer:
+          -
+            type: paragraph
+            content:
+              -
+                type: text
+                text: 'Yes. Our studio is at Gatcombe House, Copnor Road, Hilsea, and the whole team works in-house. You are welcome to come in for discovery and design reviews, or we can come to you anywhere in Portsmouth and Southsea.'
+        type: new_set
+        enabled: true
       -
         id: ppc_des_faq_01
         question: 'How much does a website cost?'
