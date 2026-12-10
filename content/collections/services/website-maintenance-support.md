@@ -3,7 +3,7 @@ id: c8d9e0f1-0000-0000-0000-000000000008
 blueprint: service
 title: 'Website Maintenance and Support'
 meta_title: 'Website Maintenance & Support Services | Plans from £190'
-meta_description: 'Website maintenance and support plans for WordPress, Shopify and Statamic. Updates, monitoring, backups and development hours from an in-house UK team.'
+meta_description: 'Website maintenance and support packages from £190 a month, with development hours included. WordPress, Shopify, WooCommerce and Statamic, from an in-house UK team.'
 slug: website-maintenance-support
 card_text: 'Website maintenance and support plans that keep your site secure, fast and moving forward. Plans from £190 per month, no long-term contracts.'
 page_text: 'Most agencies build a site and disappear. We do not. Our website maintenance and support plans keep the sites we build and the sites we take on in the best possible shape long after launch - plugin and theme updates, uptime monitoring, backups, security patches, monthly reports and ongoing development hours when you need them.'
@@ -33,7 +33,7 @@ icon: support.svg
 page_builder:
   -
     id: services_hero_sh_01
-    above_title: 'Website Support Portsmouth'
+    above_title: 'Plans from £190 a month'
     title: 'Website maintenance and support services'
     text:
       -
@@ -41,57 +41,109 @@ page_builder:
         content:
           -
             type: text
-            text: 'Support and maintenance that actually has your back. Plugin and theme updates, uptime monitoring, backups, security patches, monthly reports and development hours - handled by an in-house UK team who already know your site. Plans start at £190 per month with no long-term contracts.'
-    cta_title: 'Book a Call'
+            text: 'Most maintenance packages keep a website online. Ours keep it moving forward. Every plan includes development time with the people who build websites for a living, for new features, fixes and improvements, alongside the updates, backups and monitoring. 30-day rolling, with no long-term contracts.'
+    cta_title: 'Book an intro call'
     book_appointment: true
     type: services_hero
     enabled: true
   -
-    id: split_stats_sh_01
-    title: '50+ sites, quietly kept in shape'
-    text:
+    id: prose_sh_why_190
+    above_title: 'Why £190'
+    above_title_variant: above-title--secondary
+    title: 'Why our plans start at £190 a month'
+    body:
       -
         type: paragraph
         content:
           -
             type: text
-            text: 'Fifty-plus live websites currently sit on our support plans. Some were built by us. Plenty were built by other agencies and picked up when the original developer moved on. All of them are patched, backed up, monitored and improved on a regular schedule so nothing has a chance to become a crisis.'
-    stats:
+            text: 'Cheaper maintenance packages have their place, particularly for small sites that rarely change and just need updates and monitoring. Most of them stop at automated plugin updates, backups and uptime checks.'
       -
-        id: stat_sh_01
-        number: 50+
-        label: 'Sites Currently Supported'
-        type: new_set
-        enabled: true
+        type: paragraph
+        content:
+          -
+            type: text
+            text: 'Our plans are for businesses that see their website as part of how they operate and want to keep improving it. Your support hours can go on:'
       -
-        id: stat_sh_02
-        number: 12+
-        label: 'Years Experience'
-        type: new_set
-        enabled: true
+        type: bulletList
+        content:
+          -
+            type: listItem
+            content:
+              -
+                type: paragraph
+                content:
+                  -
+                    type: text
+                    text: 'new features and custom development'
+          -
+            type: listItem
+            content:
+              -
+                type: paragraph
+                content:
+                  -
+                    type: text
+                    text: 'improvements to existing layouts'
+          -
+            type: listItem
+            content:
+              -
+                type: paragraph
+                content:
+                  -
+                    type: text
+                    text: 'new landing pages and content sections'
+          -
+            type: listItem
+            content:
+              -
+                type: paragraph
+                content:
+                  -
+                    type: text
+                    text: 'investigating and fixing bugs'
+          -
+            type: listItem
+            content:
+              -
+                type: paragraph
+                content:
+                  -
+                    type: text
+                    text: 'third-party integrations and APIs'
+          -
+            type: listItem
+            content:
+              -
+                type: paragraph
+                content:
+                  -
+                    type: text
+                    text: 'speed and user experience improvements'
+          -
+            type: listItem
+            content:
+              -
+                type: paragraph
+                content:
+                  -
+                    type: text
+                    text: "technical advice when you're planning something new"
       -
-        id: stat_sh_03
-        number: 24/7
-        label: 'Automated Uptime Monitoring'
-        type: new_set
-        enabled: true
-    cta_title: 'Book a Call'
-    book_appointment: true
-    cta_classes: button--primary
-    type: split_stats
+        type: paragraph
+        content:
+          -
+            type: text
+            text: 'You deal directly with the people responsible for your website, not a ticket queue or an outsourced team.'
+    image_position: right
+    image: 'wearejunglebrandshoot-iggy&lime-23.jpg'
+    type: prose_section
     enabled: true
-    image: website-support-card.jpg
   -
     id: feature_cards_sh_01
-    above_title: "What's Included"
-    title: 'Everything Covered. Nothing Left to Chance.'
-    text:
-      -
-        type: paragraph
-        content:
-          -
-            type: text
-            text: "Our support plans cover everything your website needs to stay healthy, secure, and performing - so you're not left scrambling when something goes wrong."
+    title: ''
+    text: []
     cards:
       -
         id: fc_sh_01
@@ -141,7 +193,7 @@ page_builder:
   -
     id: pricing_sh_01
     above_title: 'Support Plans'
-    title: 'Support That Suits Your Business'
+    title: 'Website maintenance packages'
     text:
       -
         type: paragraph
@@ -315,6 +367,28 @@ page_builder:
     type: pricing
     enabled: true
   -
+    id: prose_sh_month_looks_like
+    above_title: 'A Month In Support'
+    above_title_variant: above-title--secondary
+    title: 'What a month on a support plan looks like'
+    body:
+      -
+        type: paragraph
+        content:
+          -
+            type: text
+            text: "No two months are the same, which is why our plans aren't a fixed list of tasks. One client might use the month on layouts for a new campaign. Another might need an API integration investigated or a customer journey improved. We agree the priorities with you, so the hours go where they'll do the most good."
+      -
+        type: paragraph
+        content:
+          -
+            type: text
+            text: "Alongside that, the maintenance carries on in the background: updates reviewed and applied, security monitored, performance checked and existing features tested. If you're launching a new service, product range or internal process, bring us into the conversation early and we'll show you how the website can support it."
+    image_position: left
+    image: website-support-card.jpg
+    type: prose_section
+    enabled: true
+  -
     id: process_how_support_works
     above_title: 'How Support Works'
     above_title_variant: above-title--secondary
@@ -394,73 +468,65 @@ page_builder:
     type: process_carousel
     enabled: true
   -
-    id: process_take_over
+    id: prose_sh_takeover
     above_title: 'Taking Over'
     above_title_variant: above-title--secondary
-    title: 'Taking on a website we did not build'
-    intro_text: 'Most people who search for website maintenance already have a site and a problem. Here is how we pick sites up cleanly when the original developer is gone.'
-    steps:
+    title: "Taking on a website we didn't build"
+    body:
       -
-        id: step_takeover_handover
-        tab_label: Handover
-        fa_icon: handshake
-        heading: 'What the handover involves'
-        step_text:
+        type: paragraph
+        content:
           -
-            type: paragraph
-            content:
-              -
-                type: text
-                text: 'A short discovery call to understand what you have and what you need. Then we ask for access to the hosting, CMS, DNS and any third-party services the site relies on. Anything the previous developer set up in their own account (staging environments, plugin licences, deployment tools) we get moved into yours.'
-        type: new_set
-        enabled: true
+            type: text
+            text: "Most new support clients come to us frustrated with their current agency: slow changes, poor communication, a charge for every small edit or a site that isn't performing. Others have a site nobody has looked after for years. It looks fine on the surface, but the software is out of date, features are starting to fail and security is becoming a worry."
       -
-        id: step_takeover_audit
-        tab_label: 'Site audit'
-        fa_icon: clipboard-check
-        heading: 'A site audit before we commit'
-        step_text:
+        type: paragraph
+        content:
           -
-            type: paragraph
-            content:
-              -
-                type: text
-                text: 'Before starting the retainer we do a proper look through the site. Sometimes the code is clean, well organised and easy to work with. Sometimes it is not. If there is something that needs fixing before support can sensibly start (broken updates, insecure plugins, hosting that will not let us do our job) we tell you and quote for the fix upfront. Never a nasty surprise on invoice one.'
-        type: new_set
-        enabled: true
+            type: text
+            text: "Horizon Leisure is a good example. We took on a WordPress site with an integration into Legend, its leisure management system, that was causing problems with online membership sign-ups. Rather than patching the same issues again and again, we've been getting to the root of them and rebuilding the parts of the integration that needed it. Support isn't always plugin updates and content changes. Sometimes it means working through someone else's code and a third-party system to fix the real problem."
       -
-        id: step_takeover_bad_build
-        tab_label: 'Bad builds'
-        fa_icon: triangle-exclamation
-        heading: 'What if the build is bad?'
-        step_text:
+        type: heading
+        attrs:
+          level: 3
+        content:
           -
-            type: paragraph
-            content:
-              -
-                type: text
-                text: 'Sometimes a site is beyond a sensible support relationship - a WordPress build so plugin-heavy that every update is a coin flip, or a page-builder mess where nothing can be changed without breaking something else. When that happens we say so honestly and talk about whether a '
-              -
-                type: text
-                marks:
-                  -
-                    type: link
-                    attrs:
-                      href: /services/web-design
-                text: redesign
-              -
-                type: text
-                text: ' or migration makes more sense than propping up what is already there.'
-        type: new_set
-        enabled: true
-    type: process_carousel
+            type: text
+            text: 'What we do first'
+      -
+        type: paragraph
+        content:
+          -
+            type: text
+            text: "The first thing we do isn't fix things. It's understanding what we've inherited: the hosting, the code, the plugins, security, backups and how the site works, plus whether you own and can access every account it relies on. We make sure there's a reliable backup, and a staging site where it's needed, before we change anything. Updating every plugin on a neglected site at once can cause more problems than it solves."
+      -
+        type: paragraph
+        content:
+          -
+            type: text
+            text: "Then we prioritise by security, stability, performance and what matters most to your business. We won't push a rebuild if the site can be improved. If the build is poor enough that repairs would cost more than doing it properly, we'll tell you."
+    image_position: right
+    image: website-audit.jpg
+    type: prose_section
+    enabled: true
+  -
+    id: prose_sh_wp_hampshire
+    above_title: WordPress
+    above_title_variant: above-title--secondary
+    title: 'WordPress support in Portsmouth and Hampshire'
+    body:
+      -
+        type: paragraph
+        content:
+          -
+            type: text
+            text: "Most of our support work is on WordPress, for sites we built and sites we've picked up from other developers. A lot of those clients are in Portsmouth and across Hampshire, so we can come and see you when it helps, but the support works the same wherever you are."
+    image_position: left
+    image: '2wearejunglebrandshoot-iggy&lime-127.jpg'
+    type: prose_section
     enabled: true
   -
     id: process_wp_support
-    above_title: WordPress
-    above_title_variant: above-title--secondary
-    title: 'WordPress maintenance and support'
-    intro_text: 'The bulk of our support work is on WordPress - sites we built and sites we picked up from other agencies. If yours has drifted, this is the right place to land.'
     steps:
       -
         id: step_wp_updates
@@ -817,35 +883,23 @@ page_builder:
     enabled: true
   -
     id: faq_accordion_sh_01
-    above_title: 'Common Questions'
+    above_title: FAQs
     title: 'Website maintenance and support FAQs'
     items:
       -
-        id: faq_sh_new_what
-        question: 'What is website maintenance?'
+        id: faq_sh_included
+        question: "What's included in website maintenance?"
         answer:
           -
             type: paragraph
             content:
               -
                 type: text
-                text: 'Website maintenance is the ongoing work needed to keep a live website running properly: plugin and theme updates applied and tested, uptime monitoring, backups, security scanning and patching, monthly checks, and development hours for the small changes every site accumulates. Without it, sites drift, break unpredictably, and become expensive to rescue when they do.'
+                text: 'Updates to the CMS, theme and plugins, tested before they go live; 24/7 uptime monitoring; backups; security scanning and patching; monthly reports; and development hours for changes, fixes and new features. Any work we do on your site counts towards your hours.'
         type: new_set
         enabled: true
       -
-        id: faq_sh_new_takeover
-        question: 'Can you take over a website built by another agency?'
-        answer:
-          -
-            type: paragraph
-            content:
-              -
-                type: text
-                text: 'Yes, and this is how most of our new support clients start. We do a short discovery call, review the site, quote for any upfront fixes needed before support can sensibly start, then onboard you onto the plan that fits. Access, licences and any tooling the original developer set up in their own accounts get moved into yours as part of the handover.'
-        type: new_set
-        enabled: true
-      -
-        id: faq_sh_new_cost
+        id: faq_sh_cost
         question: 'How much does website maintenance cost?'
         answer:
           -
@@ -853,11 +907,23 @@ page_builder:
             content:
               -
                 type: text
-                text: 'Plans start at £190 per month on the Essentials tier, £360 on Growth and £640 on Priority. Every tier is on a 30-day rolling basis with no long-term contracts and includes a set number of development hours (2 / 4 / 8) alongside the maintenance work. Extra hours are billed at £95 + VAT.'
+                text: "Plans are £190 a month on Essentials (2 hours), £360 on Growth (4 hours) and £640 on Priority (8 hours), all + VAT. Every plan is on a 30-day rolling basis, with no long-term contract, and you can move between plans with 30 days' notice. Hours don't roll over, and extra hours are £95 + VAT."
         type: new_set
         enabled: true
       -
-        id: faq_sh_new_response
+        id: faq_sh_takeover
+        question: 'Can you take over a website another agency built?'
+        answer:
+          -
+            type: paragraph
+            content:
+              -
+                type: text
+                text: "Yes, and that's how most of our support clients start. We have a short call, review the site, quote for anything that needs fixing before support can start, and then move access, licences and accounts into your name as part of the handover."
+        type: new_set
+        enabled: true
+      -
+        id: faq_sh_response
         question: 'How quickly will you respond if something breaks?'
         answer:
           -
@@ -865,114 +931,31 @@ page_builder:
             content:
               -
                 type: text
-                text: 'Uptime monitoring runs 24/7 so we usually know before you do. Response times on the plans are 2 business days on Essentials, next business day on Growth and same day on Priority - these are the times to acknowledge and estimate, not always the time to complete. We are a small in-house UK team, not a 24/7 support desk. Almost every emergency is best handled by a considered response the next morning rather than a rushed one at 3am.'
+                text: "Uptime monitoring runs 24/7, so we usually know before you do. We'll acknowledge your request and give you an estimate within 2 business days on Essentials, the next business day on Growth and the same day on Priority. We're a small in-house team, not a 24/7 helpdesk."
         type: new_set
         enabled: true
       -
-        id: faq_sh_01
-        question: 'What platforms do your support plans cover?'
+        id: faq_sh_platforms
+        question: 'Which platforms do your plans cover?'
         answer:
           -
             type: paragraph
             content:
               -
                 type: text
-                text: 'All plans cover WordPress, WooCommerce, Shopify, and Statamic. If your site is built on something else, get in touch and we can discuss what we can do.'
+                text: "WordPress, WooCommerce, Shopify and Statamic. If your site is built on something else, get in touch and we'll tell you what we can do."
         type: new_set
         enabled: true
       -
-        id: faq_sh_02
-        question: 'Are there long-term contracts?'
+        id: faq_sh_hosting
+        question: 'Do you offer hosting as well?'
         answer:
           -
             type: paragraph
             content:
               -
                 type: text
-                text: 'No. All support plans are on a 30-day rolling basis. You can cancel with 30 days notice at any time - no lock-ins, no penalties.'
-        type: new_set
-        enabled: true
-      -
-        id: faq_sh_03
-        question: 'Do unused hours roll over to the next month?'
-        answer:
-          -
-            type: paragraph
-            content:
-              -
-                type: text
-                text: "Hours don't roll over month to month. If you need more than your plan allows, additional hours are billed at £95/hr + VAT."
-        type: new_set
-        enabled: true
-      -
-        id: faq_sh_04
-        question: 'What counts as a support hour?'
-        answer:
-          -
-            type: paragraph
-            content:
-              -
-                type: text
-                text: 'Any work we do on your site - content updates, plugin updates, bug fixes, new pages, design tweaks, or development tasks. If we work on your site, we log the time.'
-        type: new_set
-        enabled: true
-      -
-        id: faq_sh_05
-        question: 'What happens if my site goes down?'
-        answer:
-          -
-            type: paragraph
-            content:
-              -
-                type: text
-                text: "We monitor all supported sites 24/7. If your site goes down, we're alerted immediately and act fast to get it back online - you'll hear from us before you notice the problem."
-        type: new_set
-        enabled: true
-      -
-        id: faq_sh_06
-        question: 'Do you offer hosting as well as support?'
-        answer:
-          -
-            type: paragraph
-            content:
-              -
-                type: text
-                text: 'Yes. See the '
-              -
-                type: text
-                marks:
-                  -
-                    type: link
-                    attrs:
-                      href: /services/hosting
-                text: 'managed hosting page'
-              -
-                type: text
-                text: ' for what the hosting side covers. Most clients bundle hosting into their support plan for one relationship and one invoice. If you already have hosting you are happy with, keep it - support works fine alongside another provider.'
-        type: new_set
-        enabled: true
-      -
-        id: faq_sh_07
-        question: 'Can I upgrade or downgrade my plan?'
-        answer:
-          -
-            type: paragraph
-            content:
-              -
-                type: text
-                text: 'Yes. Plans can be changed with 30 days notice. If your needs change, just let us know and we will move you to the right plan.'
-        type: new_set
-        enabled: true
-      -
-        id: faq_sh_08
-        question: 'Do you support sites you did not build?'
-        answer:
-          -
-            type: paragraph
-            content:
-              -
-                type: text
-                text: "Yes - we support sites built by other agencies too. We'll review your site first to make sure we're comfortable taking it on, then onboard you onto the right plan."
+                text: "Yes. Most clients bundle hosting with their support plan for one relationship and one invoice. If you're happy with your current host, keep it, because support works fine alongside another provider."
         type: new_set
         enabled: true
     type: faq_accordion
@@ -992,6 +975,7 @@ page_builder:
     book_appointment: true
     illustration: julius-ipad.svg
     type: cta_block
+    julius_variant: paperwork
     enabled: true
     book_appointment_2: false
 use_meta_keywords: false
@@ -1001,7 +985,7 @@ sitemap_priority: '0.5'
 sitemap_changefreq: daily
 override_twitter_settings: false
 updated_by: 58fc95e0-3fe5-49b8-aa57-e8aa20e69afa
-updated_at: 1784028958
+updated_at: 1796896574
 card_image: website-support-card.jpg
 ad_image: wearejungle-7-support.jpg
 ---

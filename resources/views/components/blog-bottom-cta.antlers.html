@@ -1,0 +1,33 @@
+{{# End-of-post CTA. Pink card on blue background, Julius wave on the right, two buttons on the left. Mirrors the sector-page pattern in page_builder/_cta_block. #}}
+<section class="bg-brand-primary py-16 lg:py-24">
+    <div class="container">
+        <div class="bg-brand-secondary border-[3px] border-black rounded-[40px] lg:rounded-[60px] overflow-hidden js-fade-up">
+            <div class="grid grid-cols-1 lg:grid-cols-[1fr_360px] items-center">
+
+                <div class="p-8 md:p-12 lg:p-16">
+                    <h2 class="font-heading uppercase text-[38px] sm:text-[42px] lg:text-[41px] xl:text-[44px] leading-none text-black mb-5">
+                        {{ bottom_cta_heading ?? 'Ready to talk websites?' }}
+                    </h2>
+                    <p class="text-black text-[16px] lg:text-[17px] leading-relaxed mb-8 max-w-[560px]">
+                        {{ bottom_cta_text ?? 'Send us a brief, a URL or an idea and we will come back with a real answer. Or book a 30-minute call if you would rather talk it through.' }}
+                    </p>
+                    <div class="flex flex-wrap gap-4">
+                        {{ partial:components/button title="Book a 30-minute call" book_appointment="true" classes="button--primary" }}
+                        {{ partial:components/button url="/contact" title="Send us a brief" classes="button--light-blue" }}
+                    </div>
+                </div>
+
+                <div class="hidden lg:flex items-end justify-center h-full py-12">
+                    <div class="w-[65%] max-w-[300px]">
+                        {{ if julius_variant }}
+                            {{ partial src="components/icons/julius-{julius_variant}" }}
+                        {{ else }}
+                            {{ partial:components/icons/julius-waving }}
+                        {{ /if }}
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</section>

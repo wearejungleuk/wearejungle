@@ -1430,6 +1430,30 @@ fields:
                     container: assets
                     type: assets
                     display: 'Illustration (right side)'
+                    instructions: 'Takes priority. If empty, picks the Julius below instead.'
+                -
+                  handle: julius_variant
+                  field:
+                    type: select
+                    display: 'Julius illustration (fallback)'
+                    instructions: 'Shown only if no illustration is uploaded above. Defaults to Waving.'
+                    clearable: true
+                    options:
+                      waving: 'Waving (default, friendly)'
+                      wave: 'Wave (the classic)'
+                      dental: 'Dental'
+                      laptop: 'Laptop'
+                      macbook: 'MacBook'
+                      phone: 'On phone'
+                      paperwork: 'Paperwork'
+                      pencil: 'Pencil'
+                      shopping: 'Shopping'
+                      construction: 'Construction'
+                      cool: 'Cool'
+                      strut: 'Strut'
+                      skateboard: 'Skateboard'
+                      mouse-click: 'Mouse click'
+                      standing-wave: 'Standing wave'
             work_grid:
               display: 'Work Grid'
               fields: {  }

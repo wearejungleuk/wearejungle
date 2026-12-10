@@ -86,6 +86,7 @@ page_builder:
     book_appointment_2: true
     illustration: julius-ipad.svg
     type: cta_block
+    julius_variant: macbook
     enabled: true
 author: 58fc95e0-3fe5-49b8-aa57-e8aa20e69afa
 use_meta_keywords: false

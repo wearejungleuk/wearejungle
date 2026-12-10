@@ -1019,6 +1019,7 @@ page_builder:
     book_appointment_2: false
     illustration: julius-ipad.svg
     type: cta_block
+    julius_variant: mouse-click
     enabled: true
 use_meta_keywords: false
 no_index_page: false

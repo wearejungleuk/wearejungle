@@ -31,8 +31,10 @@
                             {{ illustration }}
                             <img src="{{ url }}" alt="{{ alt }}" class="w-full h-auto">
                             {{ /illustration }}
+                        {{ elseif julius_variant }}
+                            {{ partial src="components/icons/julius-{julius_variant}" }}
                         {{ else }}
-                            {{ partial:components/icons/julius-wave }}
+                            {{ partial:components/icons/julius-waving }}
                         {{ /if }}
                     </div>
                 </div>

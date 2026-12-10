@@ -8,22 +8,21 @@ page_builder:
     id: mhmam90y
     image_left: left-julius-1762366987.svg
     image_right: right-julius.svg
-    above_title: 'Shaping Portsmouth Business of the Year 2026'
+    above_title: 'Based in Hilsea, Portsmouth'
     above_title_variant: above-title--secondary
-    title: 'Web Design & Development (Agency) in Portsmouth'
-    supporting_line: 'Websites that perform as good as they look'
+    title: 'Web design & development agency in Hampshire'
+    supporting_line: 'Custom builds from £4,500 + VAT. Support plans from £190 a month.'
     text:
       -
         type: paragraph
         content:
           -
             type: text
-            text: 'Looks attract. Performance converts. We help growing businesses get both - without the drama or inflated agency fees.'
-    cta: /contact
-    cta_title: 'Start Your Project'
+            text: 'Custom websites for established Hampshire businesses that have outgrown templates. You work directly with the people who design and build your site, your team can edit every page after launch, and you own all of it.'
+    cta_title: 'Book an intro call'
     type: home_hero
     enabled: true
-    book_appointment: false
+    book_appointment: true
   -
     id: mhmct9a7
     title: "We Are Jungle's Friends"
@@ -34,20 +33,22 @@ page_builder:
       - jd-dental-logo.svg
       - mrg-effitas-logo.svg
       - my-streets-logo.svg
-      - elevate-logo.svg
+      - nuvo-dental-logo.svg
+      - rmi-logo-white.svg
+      - spark-logo-white-rgb.svg
     type: logos_carousel
     enabled: true
   -
     id: f182cf72
     above_title: Services
-    title: 'Websites built properly, from start to finish'
+    title: 'Web design and development services'
     text:
       -
         type: paragraph
         content:
           -
             type: text
-            text: 'We design and build custom websites for businesses in Portsmouth, across Hampshire and beyond. No templates. No page builders. Just properly-written sites that stay fast, secure and easy to update as your business grows.'
+            text: 'We design and build custom websites for businesses across Hampshire and beyond, on Statamic, WordPress, Shopify and WooCommerce. No page builders and no bloated themes, just properly written sites that stay fast, secure and easy to update.'
     cta: /contact
     cta_title: 'Get a Quote'
     type: services_with_icons
@@ -83,68 +84,56 @@ page_builder:
     type: text_carousel
     enabled: true
   -
-    id: mhnb5t8b
-    title: 'Why teams pick We Are Jungle'
-    carousel:
+    id: prose_home_why_hampshire
+    above_title: 'Why Us'
+    above_title_variant: above-title--secondary
+    title: 'Why Hampshire businesses choose us over a big agency or a freelancer'
+    body:
       -
-        id: mhnb6561
-        title: 'Websites That Actually Work'
-        text:
+        type: paragraph
+        content:
           -
-            type: paragraph
-            content:
-              -
-                type: text
-                text: 'Not just pretty pixels, we build sites that drive sales, leads, and lasting impact.'
-        icon: asset-128.svg
-        type: new_set
-        enabled: true
+            type: text
+            text: "Bigger agencies carry bigger overheads, and those end up on your invoice. We've worked inside those agencies. The people doing the work there have the same experience we do, but you could easily end up with a junior building your site. With us, Brad works on every project."
       -
-        id: mhnbaiav
-        title: 'Support That Sticks Around'
-        text:
+        type: paragraph
+        content:
           -
-            type: paragraph
-            content:
-              -
-                type: text
-                text: 'We don’t vanish after launch. Expect ongoing care, updates, and real partnership.'
-        icon: asset-126.svg
-        type: new_set
-        enabled: true
-      -
-        id: mhnbb815
-        title: 'Fast, Scalable, Reliable'
-        text:
-          -
-            type: paragraph
-            content:
-              -
-                type: text
-                text: 'Sites that load in a blink, grow with your business, and never crack under pressure.'
-        icon: asset-129.svg
-        type: new_set
-        enabled: true
-      -
-        id: mhnbbmly
-        title: 'Custom, Not Cookie-Cutter'
-        text:
-          -
-            type: paragraph
-            content:
-              -
-                type: text
-                text: 'No templates, no shortcuts - just tailored solutions that fit your brand like a glove.'
-        icon: asset-117.svg
-        type: new_set
-        enabled: true
-    type: text_and_icon_carousel
+            type: text
+            text: "Compared with a freelancer, you get a dedicated client director looking after your project, a full team behind it and an agency that isn't going anywhere. We like freelancers and plenty of them do great work, but a lot of our projects come to us after a freelancer has moved on partway through. We have a name and a reputation to look after, so every piece of work has to be right."
+    image_position: right
+    image: '2wearejunglebrandshoot-iggy&lime-127.jpg'
+    type: prose_section
     enabled: true
+    white_panel: false
+  -
+    id: prose_home_right_fit
+    above_title: 'Right Fit'
+    above_title_variant: above-title--secondary
+    title: "Who we're the right fit for"
+    body:
+      -
+        type: paragraph
+        content:
+          -
+            type: text
+            text: "Our best clients already have their brand sorted. You might be brand new or 20 years old, but if you don't have some basic brand guidelines yet, get that done before you even think about a website."
+      -
+        type: paragraph
+        content:
+          -
+            type: text
+            text: "We work with a range of budgets, and we'll be straight with you. If your business needs photography, branding or other marketing groundwork first, we'll tell you to launch on something like Squarespace, get established, and come back to us when you've outgrown it."
+    image_position: left
+    image: 'wearejunglebrandshoot-iggy&lime-23.jpg'
+    type: prose_section
+    enabled: true
+    white_panel: false
   -
     id: mhndf9dy
     above_title: 'Big-agency quality, small-team reliability'
     above_title_variant: above-title--secondary
-    title: 'RECENT WEBSITE (PROJECTS)'
+    title: 'Recent website projects'
     blocks:
       -
         id: mhndgasm
@@ -174,6 +163,63 @@ page_builder:
     type: work_blocks
     enabled: true
     block_id: work
+  -
+    id: prose_home_mlc_story
+    above_title: 'Case Study'
+    above_title_variant: above-title--secondary
+    title: 'My Learning Cloud: from 17-second page loads to its best month of sales'
+    body:
+      -
+        type: paragraph
+        content:
+          -
+            type: text
+            text: 'A lot of our clients come to us after being stung by an off-the-shelf theme or a badly coded site. '
+          -
+            type: text
+            marks:
+              -
+                type: link
+                attrs:
+                  href: /work/my-learning-cloud
+            text: 'My Learning Cloud'
+          -
+            type: text
+            text: ', an online learning company, had a site built in Elementor where product pages took 17 seconds to load.'
+      -
+        type: paragraph
+        content:
+          -
+            type: text
+            text: 'We rebuilt it on our own custom theme, with the functionality written in rather than bolted on with plugins. The month it launched was its best ever for sales, and sales have kept growing since.'
+    image_position: right
+    image: 'burger-wearejunglebrandshoot-iggy&lime-89.jpg'
+    type: prose_section
+    enabled: true
+    white_panel: false
+  -
+    id: prose_home_editable
+    above_title: 'How We Build'
+    above_title_variant: above-title--secondary
+    title: 'Websites your team can edit and any good developer can pick up'
+    body:
+      -
+        type: paragraph
+        content:
+          -
+            type: text
+            text: "The thing that winds us up most about other agencies is overcomplicated builds. Some developers look down on WordPress, so they overengineer it, and the client is left with a site most WordPress developers can't work on. Everything we build follows modern standards, whether it's Statamic, WordPress or Shopify, so any competent developer on that platform could pick it up."
+      -
+        type: paragraph
+        content:
+          -
+            type: text
+            text: "The other is content that's hard-coded or locked away from the client. You should be able to update every page, including the header and footer, without calling us. A website only its developer can update ends up squeezing money out of the business that paid for it. We won't build one."
+    image_position: left
+    image: wearejungle-45-webdev.jpg
+    type: prose_section
+    enabled: true
+    white_panel: false
   -
     id: comp_table_01
     above_title: 'Why Us?'
@@ -315,68 +361,60 @@ page_builder:
     book_appointment: false
   -
     id: prose_local_01
-    above_title: 'Actually in Portsmouth'
+    above_title: Local
     above_title_variant: above-title--secondary
-    title: 'Built in Portsmouth, for businesses across Hampshire'
+    title: 'Based in Portsmouth, working across Hampshire'
     body:
       -
         type: paragraph
         content:
           -
             type: text
-            text: 'We are based in Hilsea, inside Portsmouth, and have been since day one. Not in Guildford, not in London, and not in a Dubai office pretending to be local. That matters when you want to shake hands with the person building your site rather than talk to a face on a screen.'
+            text: "We're based in Hilsea, "
+          -
+            type: text
+            marks:
+              -
+                type: link
+                attrs:
+                  href: /web-design-portsmouth
+            text: Portsmouth
+          -
+            type: text
+            text: ", and have been since day one. The whole team works from here, and none of the work is passed to freelancers or an offshore team. Whether you're in Portsmouth, Southampton, Winchester, "
+          -
+            type: text
+            marks:
+              -
+                type: link
+                attrs:
+                  href: /web-design-fareham
+            text: Fareham
+          -
+            type: text
+            text: ' or '
+          -
+            type: text
+            marks:
+              -
+                type: link
+                attrs:
+                  href: /web-design-havant
+            text: Havant
+          -
+            type: text
+            text: ', you work with the same in-house team from the first call to launch day.'
       -
         type: paragraph
         content:
           -
             type: text
-            text: 'The whole team sits in Portsmouth, and the work happens in Portsmouth. What we do not do is farm it out to freelancers, hand it to an offshore team, or dress up a directory listing as a satellite office in another city. Whether you are half an hour down the A27 or half a country away, the same in-house UK team is on the tools from discovery through to launch.'
+            text: 'Being close means we can sit in your office for a workshop or walk you through a design in person when it helps. Plenty of our clients are further afield, and that works just as well over video.'
     image_position: right
     type: prose_section
     enabled: true
     image: 'wearejunglebrandshoot-iggy&lime-119.jpg'
     white_panel: false
-  -
-    id: stats_story_01
-    above_title: 'Our Story'
-    title: 'Not our first rodeo - and it shows'
-    text:
-      -
-        type: paragraph
-        content:
-          -
-            type: text
-            text: "We've built over 100 websites, hosted dozens more, and spent years refining how we do things. We've learned what slows projects down, what causes issues later, and what actually makes a difference. The result? A smoother process and better outcomes for you."
-    cta: /about
-    cta_title: 'About Us'
-    stats:
-      -
-        id: stat_1
-        number: 100+
-        label: 'Websites launched (and still going strong)'
-        type: new_set
-        enabled: true
-      -
-        id: stat_2
-        number: 100%
-        label: 'UK Based Team'
-        type: new_set
-        enabled: true
-      -
-        id: stat_3
-        number: 12+
-        label: 'Years in the game - still care about the details'
-        type: new_set
-        enabled: true
-      -
-        id: stat_4
-        number: 50+
-        label: 'Sites we keep running smoothly behind the scenes'
-        type: new_set
-        enabled: true
-    type: stats_story
-    enabled: true
-    book_appointment: false
   -
     id: prose_pricing_01
     above_title: Pricing
@@ -388,24 +426,13 @@ page_builder:
         content:
           -
             type: text
-            text: 'Custom websites start from £4,500 + VAT. Every project is scoped and priced individually, so you know exactly what you are paying and pay only for what you need. No day rates, no surprise invoices, no drip-billed change requests.'
+            text: "Custom websites start from £4,500 + VAT. Every project is scoped and priced individually, so you know exactly what you're paying for and pay only for what you need. No day rates, no surprise invoices and no drip-billed change requests."
       -
         type: paragraph
         content:
           -
             type: text
-            text: 'Ongoing '
-          -
-            type: text
-            marks:
-              -
-                type: link
-                attrs:
-                  href: /services/website-maintenance-support
-            text: 'support plans'
-          -
-            type: text
-            text: ' start at £190 per month and cover updates, monitoring, backups and development hours. See the full pricing breakdown, including larger project tiers and support levels, on the '
+            text: 'Support plans start at £190 a month and include updates, monitoring, backups and development hours. The full breakdown, including larger projects and support levels, is on the '
           -
             type: text
             marks:
@@ -425,65 +452,6 @@ page_builder:
     enabled: true
     image: 'wearejunglebrandshoot-iggy&lime-23.jpg'
     white_panel: false
-  -
-    id: feature_cards_01
-    above_title: 'What We Do'
-    title: 'Everything you need to grow online'
-    text:
-      -
-        type: paragraph
-        content:
-          -
-            type: text
-            text: 'Strategy, design, development and support - all under one roof, all done properly.'
-    cta: /services
-    cta_title: 'See All Services'
-    cards:
-      -
-        id: card_01
-        heading: 'Strategy & Discovery'
-        card_text: 'We take the time to understand your business, your audience and your goals before we write a single line of code.'
-        type: new_set
-        enabled: true
-        fa_icon: magnifying-glass
-      -
-        id: card_02
-        heading: 'UX & Design'
-        card_text: 'Clean, considered design that puts your users first and reflects your brand at its best.'
-        type: new_set
-        enabled: true
-        fa_icon: pen-ruler
-      -
-        id: card_03
-        heading: 'Code & Builds'
-        card_text: 'Fast, secure and scalable builds on Statamic, WordPress, Shopify or WooCommerce - no bloated page builders, no hidden complexity.'
-        type: new_set
-        enabled: true
-        fa_icon: code
-      -
-        id: card_04
-        heading: 'SEO & Performance'
-        card_text: 'Built with performance baked in from day one. Core Web Vitals, structured data, the lot.'
-        type: new_set
-        enabled: true
-        fa_icon: gauge-high
-      -
-        id: card_05
-        heading: 'Ongoing Support'
-        card_text: "We don't disappear after launch. Retainer plans keep your site updated, secure and running smoothly."
-        type: new_set
-        enabled: true
-        fa_icon: life-ring
-      -
-        id: card_06
-        heading: 'Hosting & Care'
-        card_text: 'Managed hosting with monitoring, backups and fast response times - so you can focus on your business.'
-        type: new_set
-        enabled: true
-        fa_icon: server
-    type: feature_cards
-    enabled: true
-    book_appointment: false
   -
     id: mhnqvljn
     title: 'Meet the team who will build your website'
@@ -653,7 +621,7 @@ page_builder:
             content:
               -
                 type: text
-                text: 'Custom sites start from £4,500 + VAT. Every project is scoped individually so the price reflects the actual work, and you get a fixed quote before anything starts. Larger builds with integrations, e-commerce or bespoke functionality run higher. Full pricing is on the '
+                text: 'Custom websites start from £4,500 + VAT. Every project is scoped individually and you get a fixed quote before anything starts. Larger builds with integrations, e-commerce or custom functionality cost more. The full breakdown is on the '
               -
                 type: text
                 marks:
@@ -676,7 +644,7 @@ page_builder:
             content:
               -
                 type: text
-                text: 'Roughly 6 to 12 weeks depending on the shape of the project. A brochure site takes less. An e-commerce build with integrations takes more. The quote you receive at the start includes a target timescale, and we give a fixed launch date at kick-off.'
+                text: 'Usually 6 to 12 weeks, depending on the size of the project. A brochure site is quicker and an e-commerce build with integrations takes longer. Your quote includes a target timescale, and we set a launch date at kick-off.'
         type: new_set
         enabled: true
       -
@@ -688,31 +656,31 @@ page_builder:
             content:
               -
                 type: text
-                text: 'Whichever is right for the job. WordPress if you need the ecosystem and a familiar editor. Statamic if you want a modern CMS with fewer moving parts and a marketing team that can move without waiting on developers. Shopify for most e-commerce. WooCommerce if the shop needs to sit inside a WordPress site. We recommend the platform during discovery, not upfront.'
+                text: "Whichever suits the job. Statamic for most custom builds, because it's fast, secure and easy for your team to use. WordPress if you need its ecosystem or already run on it. Shopify for most e-commerce, and WooCommerce when a shop needs to sit inside a WordPress site. We recommend the platform during discovery, once we know what the site needs to do."
         type: new_set
         enabled: true
       -
-        id: faq_portsmouth_only
-        question: 'Do you only work with businesses in Portsmouth?'
+        id: faq_hampshire_only
+        question: 'Do you only work with businesses in Hampshire?'
         answer:
           -
             type: paragraph
             content:
               -
                 type: text
-                text: 'No. We are based in Hilsea, inside Portsmouth, and work across Hampshire and the UK. Being local matters when you want to meet in person or drop into a workshop, but most of our clients sit outside Portsmouth.'
+                text: "No. We're based in Hilsea, Portsmouth, and work with businesses across Hampshire and the rest of the UK. Being local helps when you want to meet in person, and everything else works just as well remotely."
         type: new_set
         enabled: true
       -
         id: faq_ownership
-        question: 'Do I own my website and everything in it?'
+        question: 'Do I own my website?'
         answer:
           -
             type: paragraph
             content:
               -
                 type: text
-                text: 'Yes. You own the domain, the code, the content, the designs and every account we set up in your name. There are no lock-ins and no clauses that transfer ownership if you leave. If we part company, you keep the site.'
+                text: 'Yes. You own the domain, the code, the content, the designs and every account we set up in your name. There are no lock-ins, and if we ever part ways, you keep the site.'
         type: new_set
         enabled: true
       -
@@ -724,7 +692,7 @@ page_builder:
             content:
               -
                 type: text
-                text: 'Every project comes with a 72-day warranty covering anything that breaks post-launch. Beyond that, our '
+                text: 'Every project comes with a 72-day warranty covering anything that goes wrong after launch. After that, our '
               -
                 type: text
                 marks:
@@ -735,7 +703,7 @@ page_builder:
                 text: 'support plans'
               -
                 type: text
-                text: ' start from £190 per month and cover updates, monitoring, security patches, backups and ongoing development hours. Roughly fifty sites are on our support plans, and most clients stay for the long term.'
+                text: ' start from £190 a month and cover updates, monitoring, security, backups and development hours.'
         type: new_set
         enabled: true
     type: faq_accordion
@@ -760,9 +728,9 @@ sitemap_priority: '0.5'
 sitemap_changefreq: daily
 override_twitter_settings: false
 updated_by: 58fc95e0-3fe5-49b8-aa57-e8aa20e69afa
-updated_at: 1795781171
-meta_title: 'Web Design & Development Agency in Portsmouth | We Are Jungle'
-meta_description: 'Web design and development agency in Portsmouth, working with businesses across Hampshire. Custom builds, in-house UK team, clear pricing and support that lasts.'
+updated_at: 1796898729
+meta_title: 'Web Design Agency Hampshire | Portsmouth Based | We Are Jungle'
+meta_description: 'Web design and development agency based in Portsmouth, building custom websites for businesses across Hampshire. In-house team, fixed quotes from £4,500 + VAT.'
 ---
 ## Welcome to your brand new Statamic site!
 

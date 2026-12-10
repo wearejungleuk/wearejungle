@@ -320,6 +320,7 @@ page_builder:
     cta_2_classes: button--light-blue
     book_appointment_2: true
     type: cta_block
+    julius_variant: cool
     enabled: true
     illustration: julius-ipad.svg
 author: 58fc95e0-3fe5-49b8-aa57-e8aa20e69afa

@@ -169,6 +169,7 @@ page_builder:
     book_appointment_2: true
     illustration: julius-ipad.svg
     type: cta_block
+    julius_variant: dental
     enabled: true
 hero_image: damira-dental-hero.jpg
 screenshot_1: damira-dental-why-choose.jpg

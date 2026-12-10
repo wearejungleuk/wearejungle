@@ -3,7 +3,7 @@ id: f3e3dbee-0000-0000-0000-000000000006
 blueprint: service
 title: 'WordPress Websites'
 meta_title: 'WordPress Web Design Portsmouth | We Are Jungle'
-meta_description: 'Custom WordPress websites without the bloat. Hand-coded themes, minimal plugins, and clean code that loads fast and stays secure. Built in Portsmouth.'
+meta_description: 'Custom WordPress websites from a Portsmouth team that has built on WordPress for years. Lean code, a handful of trusted plugins and a CMS your team can use.'
 slug: wordpress-websites
 ad_headline: 'WordPress Websites Without The Plugin Bloat'
 card_text: 'Custom WordPress builds without the bloat. Easy to update, fast to load, and built around how your business actually works.'
@@ -33,153 +33,220 @@ icon: wordpress.svg
 page_builder:
   -
     id: services_hero_wp_01
-    above_title: 'WordPress Web Design Portsmouth'
-    title: 'WordPress Websites Built to Actually Perform'
+    above_title: 'Lean code, minimal plugins'
+    title: 'WordPress web design in Portsmouth'
     text:
       -
         type: paragraph
         content:
           -
             type: text
-            text: 'We design and build sharp, commercial WordPress websites that load fast, convert visitors, and are built to last. No bloated builds, no unnecessary plugins - just clean WordPress web design that does the job properly.'
-    cta_title: 'Book a Call'
+            text: 'WordPress is where we learnt our trade, and our Portsmouth team has been designing and building WordPress websites for years. Clean code, a handful of trusted plugins and a CMS your team can use without ever breaking the layout.'
+    cta_title: 'Book an intro call'
     book_appointment: true
     type: services_hero
     enabled: true
+    book_appointment_2: false
+    dynamic_location: false
+    show_hero_testimonials: false
+    inline_form: false
   -
-    id: split_stats_wp_01
-    title: "Portsmouth's Trusted WordPress Agency"
-    text:
+    id: prose_wp_how_we_build
+    above_title: 'How We Build'
+    above_title_variant: above-title--secondary
+    title: 'How we build WordPress websites that last'
+    body:
       -
         type: paragraph
         content:
           -
             type: text
-            text: 'We design and build WordPress websites for ambitious businesses who want results, not just a pretty page. A small, dedicated team means you deal directly with the people doing the work - no layers, no handovers, just results.'
-    stats:
+            text: "We keep plugins to a minimum and build functionality ourselves wherever the budget allows. A standard build rarely has much more than the four plugins we've trusted since before We Are Jungle existed:"
       -
-        id: stat_wp_01
-        number: 100+
-        label: 'Websites Launched'
-        type: new_set
-        enabled: true
+        type: bulletList
+        content:
+          -
+            type: listItem
+            content:
+              -
+                type: paragraph
+                content:
+                  -
+                    type: text
+                    text: 'Advanced Custom Fields, for custom content structures and flexible page layouts'
+          -
+            type: listItem
+            content:
+              -
+                type: paragraph
+                content:
+                  -
+                    type: text
+                    text: 'Wordfence, for firewall protection and security monitoring'
+          -
+            type: listItem
+            content:
+              -
+                type: paragraph
+                content:
+                  -
+                    type: text
+                    text: 'Contact Form 7, for standard forms where nothing custom is needed'
+          -
+            type: listItem
+            content:
+              -
+                type: paragraph
+                content:
+                  -
+                    type: text
+                    text: 'Yoast SEO, for page titles, meta descriptions and sitemaps'
       -
-        id: stat_wp_02
-        number: 12+
-        label: 'Years Experience'
-        type: new_set
-        enabled: true
+        type: paragraph
+        content:
+          -
+            type: text
+            text: "Beyond that, we write clean, modular code another developer can follow, avoid bloated multipurpose themes, keep content separate from code so your team can't break a layout, never edit WordPress core or plugin code directly and run supported versions of PHP."
       -
-        id: stat_wp_03
-        number: 50+
-        label: 'Sites Supported'
-        type: new_set
-        enabled: true
-    cta_title: 'Book a Call'
-    book_appointment: true
-    cta_classes: button--primary
-    type: split_stats
+        type: paragraph
+        content:
+          -
+            type: text
+            text: 'No developer can promise a WordPress site will still be fast and secure in five years without looking after it. WordPress, PHP and plugins keep changing, and new vulnerabilities keep appearing. A lean build makes that much easier and cheaper to manage, and our '
+          -
+            type: text
+            marks:
+              -
+                type: link
+                attrs:
+                  href: /services/website-maintenance-support
+            text: 'support plans'
+          -
+            type: text
+            text: ' cover the rest.'
+    image_position: right
+    image: cs-garden-offices-home.jpg
+    type: prose_section
     enabled: true
-    image: wordpress-websites-card.jpg
+    white_panel: false
   -
-    id: tech_carousel_wp_01
-    intro_text: 'The WordPress stack we use to build fast, clean, and properly maintained sites.'
-    technologies:
+    id: prose_wp_damira
+    above_title: 'Case Study'
+    above_title_variant: above-title--secondary
+    title: 'Built for the team who runs it: Damira Dental Studios'
+    body:
       -
-        id: tech_wp_01
-        name: WordPress
-        description: "The world's most widely used CMS - and when built correctly, one of the most powerful. We build WordPress sites that are fast, clean, and easy to manage."
-        type: new_set
-        enabled: true
-        icon: wordpress.svg
+        type: paragraph
+        content:
+          -
+            type: text
+            text: null
+          -
+            type: text
+            marks:
+              -
+                type: link
+                attrs:
+                  href: /work/damira-dental
+            text: 'Damira Dental Studios'
+          -
+            type: text
+            text: ' is a multi-location dental group that needed one website covering a large number of practices, which its marketing team could run without relying on a developer. We built a custom WordPress site with structured content and custom functionality, so the team can make everyday changes themselves.'
       -
-        id: tech_wp_02
-        name: WooCommerce
-        description: "WordPress's native eCommerce layer. When clients need a store on WordPress, WooCommerce gives us the flexibility to build exactly what's needed."
-        type: new_set
-        enabled: true
-        icon: woocommerce-favicon-white.svg
-      -
-        id: tech_wp_03
-        name: Alpine.js
-        description: 'Lightweight JavaScript for all front-end interactivity. Small footprint, no bloat, and a much cleaner approach than loading jQuery for everything.'
-        type: new_set
-        enabled: true
-        icon: alpine.js.svg
-      -
-        id: tech_wp_04
-        name: 'Tailwind CSS'
-        description: 'Utility-first CSS that lets us build completely custom WordPress themes without the usual stylesheet bloat.'
-        type: new_set
-        enabled: true
-        icon: tailwind-css.svg
-      -
-        id: tech_wp_05
-        name: HTML5
-        description: 'Semantic, accessible markup at the core of every WordPress build - structured correctly for SEO, performance, and screen readers.'
-        type: new_set
-        enabled: true
-        icon: html5.svg
-      -
-        id: tech_wp_06
-        name: CSS3
-        description: 'Modern CSS for layouts, transitions, and visual polish across every WordPress theme we build.'
-        type: new_set
-        enabled: true
-        icon: css3.svg
-      -
-        id: tech_wp_07
-        name: PHP
-        description: 'The server-side language WordPress is built on. We write clean, modern PHP for custom themes, plugins, and integrations.'
-        type: new_set
-        enabled: true
-        icon: php.svg
-      -
-        id: tech_wp_08
-        name: JavaScript
-        description: 'Progressive JavaScript for interactive WordPress functionality - applied precisely where it adds value without adding bloat.'
-        type: new_set
-        enabled: true
-        icon: javascript.svg
-      -
-        id: tech_wp_09
-        name: MySQL
-        description: 'The database powering every WordPress site. We configure and optimise it from day one for speed and security.'
-        type: new_set
-        enabled: true
-        icon: mysql.svg
-    type: tech_carousel
+        type: paragraph
+        content:
+          -
+            type: text
+            text: "That's what we look for in our best WordPress work. Not the flashiest animations, but a site the client can keep developing without coming back to us for every small change."
+    image_position: left
+    image: 0169-damira-wickham-adriennephotography2023-6459.jpg
+    type: prose_section
     enabled: true
+    white_panel: false
   -
-    id: features_grid_wp_01
-    title: 'What We Build For'
-    intro_text: 'Every WordPress site we build is held to these three standards.'
-    items:
+    id: prose_wp_other_agencies
+    above_title: 'What We See'
+    above_title_variant: above-title--secondary
+    title: "What we find inside other agencies' WordPress sites"
+    body:
       -
-        id: fg_wp_01
-        title: 'Optimised for Performance'
-        text: 'WordPress can be fast when built correctly. We strip out the bloat, choose plugins carefully, and build sites that load quickly and score well on Core Web Vitals.'
-        type: new_set
-        enabled: true
+        type: paragraph
+        content:
+          -
+            type: text
+            text: 'Plenty of the WordPress sites we take on in Portsmouth and across Hampshire are badly overcomplicated. The worst had around 60 plugins, including one that did nothing but add a back-to-top button in the footer. A developer should be able to build that early in their career, and modern CSS does it without a plugin. Every extra plugin is something else to update, secure and slow the site down.'
       -
-        id: fg_wp_02
-        title: 'SEO-Ready from Day One'
-        text: 'Clean markup, proper heading structure, schema markup, and fast load times - every WordPress site we build is technically solid for search engines from the moment it goes live.'
-        type: new_set
-        enabled: true
+        type: paragraph
+        content:
+          -
+            type: text
+            text: "The other thing we see a lot is HTML layouts hard-coded into the content editor. The site looks fine at handover, then the first time the client changes some text or swaps an image, the layout falls apart. Clients shouldn't need to know HTML. That's what they paid an agency for."
       -
-        id: fg_wp_03
-        title: 'Built to Be Managed'
-        text: 'Your team should be able to update content without coming back to us for every change. Every WordPress build is structured for easy, confident self-management.'
-        type: new_set
-        enabled: true
-    type: features_grid
+        type: paragraph
+        content:
+          -
+            type: text
+            text: "None of that is WordPress's fault. It comes down to how the site was built."
+    image_position: right
+    image: cs-garden-offices-quick-quote-mockup.jpg
+    type: prose_section
     enabled: true
+    white_panel: false
+  -
+    id: prose_wp_right_platform
+    above_title: 'Right Platform'
+    above_title_variant: above-title--secondary
+    title: 'Is WordPress the right platform for you?'
+    body:
+      -
+        type: paragraph
+        content:
+          -
+            type: text
+            text: 'For a marketing-led website, a site with a smaller '
+          -
+            type: text
+            marks:
+              -
+                type: link
+                attrs:
+                  href: /services/woocommerce-websites
+            text: WooCommerce
+          -
+            type: text
+            text: " shop or a business already running a WordPress setup that does what it needs, WordPress is a strong choice. For larger e-commerce projects, we'd usually point you to "
+          -
+            type: text
+            marks:
+              -
+                type: link
+                attrs:
+                  href: /services/shopify-websites
+            text: Shopify
+          -
+            type: text
+            text: ", and for some custom builds we'll suggest "
+          -
+            type: text
+            marks:
+              -
+                type: link
+                attrs:
+                  href: /services/statamic-websites
+            text: Statamic
+          -
+            type: text
+            text: ", which we use for many of our own projects. Either way, we'll recommend whatever suits your business at launch and in five years' time."
+    image_position: left
+    image: mlc-home-hero-mockup.jpg
+    type: prose_section
+    enabled: true
+    white_panel: false
   -
     id: process_carousel_wp_01
     above_title: 'Our Process'
     above_title_variant: above-title--secondary
-    title: 'Your WordPress Build Journey'
+    title: 'Your WordPress build, step by step'
     intro_text: 'A structured, seamless process designed for impact.'
     steps:
       -
@@ -301,7 +368,7 @@ page_builder:
             content:
               -
                 type: text
-                text: 'I had a website before, but We Are Jungle turned it into something I''m truly proud of. The process felt effortless, and their expertise and approach made everything so easy.'
+                text: "I had a website before, but We Are Jungle turned it into something I'm truly proud of. The process felt effortless, and their expertise and approach made everything so easy."
         image:
           - image-3.png
         website: 'https://knownfor.co.uk'
@@ -391,127 +458,79 @@ page_builder:
     enabled: true
   -
     id: faq_accordion_wp_01
-    above_title: 'Common Questions'
-    title: 'WordPress FAQs'
+    above_title: FAQs
+    title: 'WordPress website FAQs'
     items:
       -
         id: faq_wp_01
-        question: 'How long does a WordPress build take?'
+        question: 'How long does a WordPress website take?'
         answer:
           -
             type: paragraph
             content:
               -
                 type: text
-                text: 'Our standard WordPress brochure sites take 10–12 weeks. More complex builds - ecommerce, bespoke functionality, larger page counts - will take longer. We scope everything upfront so you have a clear timeline before we start.'
+                text: 'Usually 6 to 12 weeks, depending on the size of the site. E-commerce, custom functionality and larger page counts take longer. We scope everything upfront, so you have a clear timeline before we start.'
         type: new_set
         enabled: true
       -
         id: faq_wp_02
-        question: "Can I update the site myself once it's live?"
+        question: 'Can my team update the site themselves?'
         answer:
           -
             type: paragraph
             content:
               -
                 type: text
-                text: "Yes. WordPress is built for non-technical teams. We'll make sure you're set up properly and comfortable managing your own content - no need to come back to us for every small change."
+                text: 'Yes. Every build is set up so your team can edit pages, add content and build new layouts from ready-made sections, without touching code or worrying about breaking anything. We train you on it at handover.'
         type: new_set
         enabled: true
       -
         id: faq_wp_03
-        question: 'Do you offer support after launch?'
+        question: 'Do you build WooCommerce shops?'
         answer:
           -
             type: paragraph
             content:
               -
                 type: text
-                text: "All WordPress websites we build come with a 72-day warranty as standard. After that, our support plans cover updates, security monitoring, and ongoing maintenance. We don't vanish after handover - that's not how we work."
+                text: "Yes. WooCommerce works well for a smaller shop inside a marketing-led WordPress site. For larger e-commerce projects, we'd usually recommend Shopify."
         type: new_set
         enabled: true
       -
         id: faq_wp_04
-        question: 'Can you connect it to the tools we already use?'
+        question: 'Can you take over or redesign our existing WordPress site?'
         answer:
           -
             type: paragraph
             content:
               -
                 type: text
-                text: "Yes. CRMs, email platforms, booking systems, payment gateways - if there's an integration worth having, we can build it in cleanly."
+                text: "Yes. We review the site first, then tell you honestly whether it can be improved or would cost less to rebuild properly. We'll only recommend a rebuild if it's the better option."
         type: new_set
         enabled: true
       -
         id: faq_wp_05
-        question: 'Is WordPress actually secure for a business website?'
+        question: 'Is WordPress secure enough for a business website?'
         answer:
           -
             type: paragraph
             content:
               -
                 type: text
-                text: "With the right build, yes. We harden every WordPress site from the ground up - sensible configuration, quality plugins only, and ongoing updates on our support plans. Security isn't an afterthought."
+                text: "With a lean build and regular updates, yes. Most WordPress security problems come from too many plugins and sites that aren't maintained. We keep plugins to a minimum, harden every site and keep it updated on our support plans."
         type: new_set
         enabled: true
       -
         id: faq_wp_06
-        question: 'Will it be set up properly for SEO?'
+        question: 'Should we choose WordPress or Statamic?'
         answer:
           -
             type: paragraph
             content:
               -
                 type: text
-                text: "Every WordPress site we build is technically solid from an SEO standpoint - clean code, fast load times, correct heading structure, and schema markup where it matters. We'll also make sure you have the tools to manage on-page SEO yourself."
-        type: new_set
-        enabled: true
-      -
-        id: faq_wp_07
-        question: 'Do you build WooCommerce and eCommerce sites?'
-        answer:
-          -
-            type: paragraph
-            content:
-              -
-                type: text
-                text: "Yes. We've built WooCommerce stores of all sizes - from simple product listings to full multi-currency setups. The checkout experience gets the same attention to detail as the rest of the site."
-        type: new_set
-        enabled: true
-      -
-        id: faq_wp_08
-        question: "What's the difference between bespoke and a template?"
-        answer:
-          -
-            type: paragraph
-            content:
-              -
-                type: text
-                text: "A template was designed for someone else's business. A bespoke WordPress build is designed specifically for yours - your brand, your goals, your users. We only build bespoke."
-        type: new_set
-        enabled: true
-      -
-        id: faq_wp_09
-        question: 'Will it work properly on mobile?'
-        answer:
-          -
-            type: paragraph
-            content:
-              -
-                type: text
-                text: "Every WordPress site we build is fully responsive and tested across devices and browsers. Mobile isn't bolted on at the end - it's considered from the first wireframe."
-        type: new_set
-        enabled: true
-      -
-        id: faq_wp_10
-        question: 'Can you redesign our existing WordPress site?'
-        answer:
-          -
-            type: paragraph
-            content:
-              -
-                type: text
-                text: 'Yes. Whether it needs a full design overhaul or just needs modernising, we can work with your existing WordPress setup or start fresh with a clean new build - whichever makes more sense.'
+                text: "Both are good platforms. WordPress suits marketing-led sites, smaller WooCommerce shops and businesses already running on it. Statamic suits some custom builds where speed and a simpler control panel matter most. We'll recommend one during discovery, based on what your site needs to do."
         type: new_set
         enabled: true
     type: faq_accordion
@@ -531,6 +550,7 @@ page_builder:
     book_appointment: true
     illustration: julius-ipad.svg
     type: cta_block
+    julius_variant: laptop
     enabled: true
     book_appointment_2: false
 use_meta_keywords: false
@@ -540,6 +560,6 @@ sitemap_priority: '0.5'
 sitemap_changefreq: daily
 override_twitter_settings: false
 updated_by: 58fc95e0-3fe5-49b8-aa57-e8aa20e69afa
-updated_at: 1784027900
+updated_at: 1796899428
 card_image: wordpress-websites-card.jpg
 ---

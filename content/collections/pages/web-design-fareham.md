@@ -229,6 +229,7 @@ page_builder:
     book_appointment: true
     illustration: julius-ipad.svg
     type: cta_block
+    julius_variant: waving
     enabled: true
     book_appointment_2: false
 author: 58fc95e0-3fe5-49b8-aa57-e8aa20e69afa

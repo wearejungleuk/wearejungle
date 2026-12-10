@@ -208,5 +208,6 @@ page_builder:
     book_appointment_2: true
     illustration: julius-ipad.svg
     type: cta_block
+    julius_variant: waving
     enabled: true
 ---

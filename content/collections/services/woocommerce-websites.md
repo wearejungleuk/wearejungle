@@ -489,6 +489,7 @@ page_builder:
     book_appointment: true
     illustration: julius-ipad.svg
     type: cta_block
+    julius_variant: shopping
     enabled: true
     book_appointment_2: false
 use_meta_keywords: false

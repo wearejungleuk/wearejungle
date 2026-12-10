@@ -237,6 +237,7 @@ page_builder:
     book_appointment_2: true
     illustration: julius-ipad.svg
     type: cta_block
+    julius_variant: cool
     enabled: true
 hero_image: city-of-subculture-hero-1785325979.jpg
 screenshot_1: city-of-subculture-stats.jpg

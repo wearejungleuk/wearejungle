@@ -710,19 +710,19 @@ default:
   -
     id: 6fc01080-17b5-41fb-b90f-d6a9f10fea57
     source_url: /web-agency-portsmouth
-    target_url: /
+    target_url: /web-design-portsmouth
     status_code: '301'
     is_active: true
   -
     id: c5b2e3ff-a84f-47a2-938e-6f681a1a6f44
     source_url: /web-designers-portsmouth
-    target_url: /
+    target_url: /web-design-portsmouth
     status_code: '301'
     is_active: true
   -
     id: 99e96f15-a9c0-4458-9b84-b7b82ff9db4e
     source_url: /web-development-portsmouth
-    target_url: /services/web-development
+    target_url: /web-design-portsmouth
     status_code: '301'
     is_active: true
   -

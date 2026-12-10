@@ -228,6 +228,7 @@ page_builder:
     book_appointment_2: true
     illustration: julius-ipad.svg
     type: cta_block
+    julius_variant: laptop
     enabled: true
 testimonial_quote: |-
   We Are Jungle did an amazing job in the consultation through to design and implementation of our website. The website requisite was complex with a full ERP integration required and they made the whole process seamless. The communication throughout was excellent with our needs listened to carefully and deliverables executed perfectly, their expertise was invaluable in providing us with a website that's functional, modern, scalable and delivers in line with our business needs.

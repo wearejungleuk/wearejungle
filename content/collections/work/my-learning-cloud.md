@@ -217,6 +217,7 @@ page_builder:
     book_appointment_2: true
     illustration: julius-ipad.svg
     type: cta_block
+    julius_variant: laptop
     enabled: true
 hero_image: my-learning-cloud-hero.jpg
 screenshot_1: my-learning-cloud-products.jpg

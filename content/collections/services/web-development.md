@@ -2,8 +2,8 @@
 id: 15b87cff-0000-0000-0000-000000000002
 blueprint: service
 title: 'Web Development'
-meta_title: 'Web Development Services in Portsmouth | We Are Jungle'
-meta_description: 'Custom web development for businesses that need more than a template. WordPress, Shopify and bespoke builds with the integrations your business runs on.'
+meta_title: 'Bespoke & Custom Web Development Services | We Are Jungle'
+meta_description: 'Bespoke web development for businesses that need more than a template. System integrations, custom content management and website migration services, built in-house.'
 slug: web-development
 ad_headline: 'Custom Web Development Without The Compromise'
 card_text: 'Clean, scalable builds using modern tools and frameworks. Fast, flexible, and built to last - not patched together.'
@@ -33,161 +33,437 @@ icon: web-development.svg
 page_builder:
   -
     id: services_hero_wdev_01
-    above_title: 'Web Development Portsmouth'
-    title: 'Web development services in Portsmouth'
+    above_title: 'Integrations, migrations and custom builds'
+    title: 'Bespoke web development services'
     text:
       -
         type: paragraph
         content:
           -
             type: text
-            text: 'Custom web development for businesses that need more than a template. WordPress, Shopify, WooCommerce, Statamic and bespoke builds - with the integrations, tracking and business tools your site needs to actually earn its keep. In-house Portsmouth team serving clients across Hampshire and the UK, no offshoring.'
-    cta_title: 'Book a Call'
+            text: "Bespoke web development for businesses that have outgrown templates. We build websites around how your business works, so the technology fits your processes rather than the other way round. We connect your site to the systems you already run, set it up so your team enters content once and sees it everywhere it belongs, and move sites between platforms without losing the rankings they've earned."
+    cta_title: 'Book an intro call'
     book_appointment: true
     type: services_hero
     enabled: true
   -
-    id: split_stats_wdev_01
-    title: 'Custom web development, built around your business'
+    id: prose_wdev_when_custom
+    above_title: 'When Custom Fits'
+    above_title_variant: above-title--secondary
+    title: "When you need custom web development, and when you don't"
+    body:
+      -
+        type: paragraph
+        content:
+          -
+            type: text
+            text: "If your website needs to bring in business, it has to be built properly, and that includes being technically sound for search. If you want something shaped around your business rather than a cookie-cutter template, that's where we come in."
+      -
+        type: paragraph
+        content:
+          -
+            type: text
+            text: "If you just need a shop window and don't have the budget yet, use Squarespace until you outgrow it. We'd rather tell you that than sell you a build you don't need."
+    image_position: right
+    image: 'wearejunglebrandshoot-iggy&lime-91.jpg'
+    type: prose_section
+    enabled: true
+  -
+    id: prose_wdev_custom_cms
+    above_title: 'Content Management'
+    above_title_variant: above-title--secondary
+    title: 'Custom content management: enter it once, see it everywhere'
+    body:
+      -
+        type: paragraph
+        content:
+          -
+            type: text
+            text: "A big part of every build is how you'll manage the site after launch. We set up content types around your business, such as services, case studies, products, team members and sectors, each with its own structure in the CMS."
+      -
+        type: paragraph
+        content:
+          -
+            type: text
+            text: "On a basic off-the-shelf WordPress site, adding a case study means building the page, updating the case studies page to show it, then remembering every other page it should appear on. With our approach, you enter it once and the site shows it everywhere it's relevant. Less admin, and no pages left out of date."
+    image_position: left
+    image: '2kay-wearejunglebrandshoot-iggy&lime-177.jpg'
+    type: prose_section
+    enabled: true
+  -
+    id: prose_wdev_qvis_sap
+    above_title: Integrations
+    above_title_variant: above-title--secondary
+    title: "Website integrations: how we connected QVIS's SAP system to its website"
+    body:
+      -
+        type: paragraph
+        content:
+          -
+            type: text
+            text: "QVIS's SAP system had been built by an overseas team, with no technical documentation explaining how product data was structured or shared. Data could only leave SAP through a manual export we didn't have access to, and what came through wasn't consistently structured."
+      -
+        type: paragraph
+        content:
+          -
+            type: text
+            text: 'There was no integration guide to follow, so we built a way to capture and analyse the incoming data, worked out how it fitted together and reverse-engineered the transfer process. Product information, technical specifications, images and datasheets now flow from '
+          -
+            type: text
+            marks:
+              -
+                type: link
+                attrs:
+                  href: /work/qvis
+            text: 'SAP to the website'
+          -
+            type: text
+            text: ' automatically, so nobody manages product data in two places.'
+      -
+        type: paragraph
+        content:
+          -
+            type: text
+            text: "It took far more development and testing than a standard API connection, and it's the kind of problem custom development exists to solve."
+    image_position: right
+    image: '2brad-wearejunglebrandshoot-iggy&lime-169.jpg'
+    type: prose_section
+    enabled: true
+  -
+    id: prose_wdev_migrations
+    above_title: Migrations
+    above_title_variant: above-title--secondary
+    title: 'Website migration services that keep your rankings'
+    body:
+      -
+        type: paragraph
+        content:
+          -
+            type: text
+            text: 'The biggest mistake we see when agencies migrate a site is having no SEO migration plan. Without mapping the old URLs, setting up 301 redirects and carrying over the metadata that matters, a business can lose rankings, traffic and enquiries that took years to build.'
+      -
+        type: paragraph
+        content:
+          -
+            type: text
+            text: 'The other is access. Domains, DNS and hosting are often held by a previous agency or a third party, and chasing them at launch causes delays nobody needs.'
+      -
+        type: paragraph
+        content:
+          -
+            type: text
+            text: 'We plan migrations well ahead. We audit the current site, map the redirects, review what needs carrying over for search and get access to everything before launch day, then check the site before and after it goes live.'
+      -
+        type: paragraph
+        content:
+          -
+            type: text
+            text: ''
+          -
+            type: text
+            marks:
+              -
+                type: link
+                attrs:
+                  href: /work/my-learning-cloud
+            text: 'My Learning Cloud'
+          -
+            type: text
+            text: ' came off Elementor onto a custom WordPress build, and its courses page went from over 12 seconds to load to under one. '
+          -
+            type: text
+            marks:
+              -
+                type: link
+                attrs:
+                  href: /work/pro-sealants
+            text: 'Pro Sealants'
+          -
+            type: text
+            text: ' moved from WordPress and Elementor to Shopify and made its first online sale within a week of launch. '
+          -
+            type: text
+            marks:
+              -
+                type: link
+                attrs:
+                  href: /work/cs-garden-offices
+            text: 'CS Garden Offices'
+          -
+            type: text
+            text: ' left Wix with its Google Ads tracking intact, switching campaigns to the new site on launch day.'
+      -
+        type: heading
+        attrs:
+          level: 3
+        content:
+          -
+            type: text
+            text: 'Your domain should always be yours'
+      -
+        type: paragraph
+        content:
+          -
+            type: text
+            text: "We've come across agencies that register a client's domain in their own name, then charge to transfer it. Your domain is a business asset. You should always own and control it, whoever looks after your website."
+    image_position: left
+    type: prose_section
+    enabled: true
+    image: 'wearejunglebrandshoot-iggy&lime-205.jpg'
+  -
+    id: prose_wdev_projects_offshelf
+    above_title: 'Technical Builds'
+    above_title_variant: above-title--secondary
+    title: "Projects an off-the-shelf site couldn't do"
+    body:
+      -
+        type: paragraph
+        content:
+          -
+            type: text
+            text: 'Every site we build is designed around the business, with custom layouts, animation, interactive elements and user journeys, rather than a pre-built theme bent to fit. Some of our more technical projects:'
+      -
+        type: bulletList
+        content:
+          -
+            type: listItem
+            content:
+              -
+                type: paragraph
+                content:
+                  -
+                    type: text
+                    marks:
+                      -
+                        type: link
+                        attrs:
+                          href: /work/qvis
+                    text: QVIS
+                  -
+                    type: text
+                    text: ', an SAP integration that sends product information, technical specifications, images and datasheets straight to the website.'
+          -
+            type: listItem
+            content:
+              -
+                type: paragraph
+                content:
+                  -
+                    type: text
+                    marks:
+                      -
+                        type: link
+                        attrs:
+                          href: /work/rmi-property-partners
+                    text: 'RMI Property Partners'
+                  -
+                    type: text
+                    text: ', a property management portal where surveyors audit buildings and generate property health scores, giving clients the data to forecast future maintenance costs.'
+          -
+            type: listItem
+            content:
+              -
+                type: paragraph
+                content:
+                  -
+                    type: text
+                    marks:
+                      -
+                        type: link
+                        attrs:
+                          href: /work/delta-xero
+                    text: Delta-Xero
+                  -
+                    type: text
+                    text: ', structured product management with technical documentation, product imagery and automatically generated PDF case studies.'
+          -
+            type: listItem
+            content:
+              -
+                type: paragraph
+                content:
+                  -
+                    type: text
+                    marks:
+                      -
+                        type: link
+                        attrs:
+                          href: /work/chompr-platform
+                    text: Chompr
+                  -
+                    type: text
+                    text: ', our own ordering and loyalty platform for independent cafés, covering online and QR code table ordering, self-service kiosks, customer loyalty and a staff ordering app.'
+      -
+        type: paragraph
+        content:
+          -
+            type: text
+            text: 'Off-the-shelf software usually makes a business change its processes to suit the technology. We make the technology work around the business instead.'
+    image_position: right
+    image: '3wearejunglebrandshoot-iggy&lime-127.jpg'
+    type: prose_section
+    enabled: true
+  -
+    id: work_carousel_wdev_recent
+    above_title: 'Recent Development Work'
+    above_title_variant: above-title--secondary
+    title: 'Recent development work'
     text:
       -
         type: paragraph
         content:
           -
             type: text
-            text: 'The argument for custom over template is the same as the argument for a suit that fits. A template site is faster and cheaper on day one, and slower and more expensive by year three because everything you eventually need to change is fighting the theme it came with. We build sites shaped around how the business actually works, so they stay easy to update and cheap to maintain as the business grows.'
-    stats:
-      -
-        id: stat_wdev_01
-        number: 100+
-        label: 'Projects Delivered'
-        type: new_set
-        enabled: true
-      -
-        id: stat_wdev_02
-        number: 12+
-        label: 'Years Experience'
-        type: new_set
-        enabled: true
-      -
-        id: stat_wdev_03
-        number: '0'
-        label: 'Off-the-Shelf Solutions'
-        type: new_set
-        enabled: true
-    cta_title: 'Book a Call'
-    book_appointment: true
-    cta_classes: button--primary
-    type: split_stats
+            text: 'Custom builds with integrations, migrations off Wix or Elementor, ERP or CRM syncs, bespoke systems - if your project needs that shape, we would love to talk.'
+    work:
+      - d1b47741-1ae8-40d1-afd1-c5431c023b5f
+      - 2245d7a2-5d4f-40b8-b027-9f41ad7328dc
+      - eecf9a97-b5aa-4b75-8463-79eec3d8ccc0
+      - 3a1c9e7d-4b6f-4a20-9c2e-1e91ad7ec001
+    cta: /contact
+    cta_title: 'Start a project'
+    cta_classes: button--secondary
+    type: work_carousel
     enabled: true
-    image: web-development.jpg
+  -
+    id: prose_wdev_platforms
+    above_title: Platforms
+    above_title_variant: above-title--secondary
+    title: 'The platforms we build on'
+    body:
+      -
+        type: paragraph
+        content:
+          -
+            type: text
+            marks:
+              -
+                type: link
+                attrs:
+                  href: /services/statamic-websites
+            text: Statamic
+          -
+            type: text
+            text: ' for most custom builds, '
+          -
+            type: text
+            marks:
+              -
+                type: link
+                attrs:
+                  href: /services/wordpress-websites
+            text: WordPress
+          -
+            type: text
+            text: " when it's the right fit, "
+          -
+            type: text
+            marks:
+              -
+                type: link
+                attrs:
+                  href: /services/shopify-websites
+            text: Shopify
+          -
+            type: text
+            text: ' for most e-commerce and '
+          -
+            type: text
+            marks:
+              -
+                type: link
+                attrs:
+                  href: /services/woocommerce-websites
+            text: WooCommerce
+          -
+            type: text
+            text: ' when a shop needs to live inside a WordPress site.'
+    image_position: left
+    image: '2wearejunglebrandshoot-iggy&lime-127.jpg'
+    type: prose_section
+    enabled: true
   -
     id: tech_carousel_wdev_01
-    intro_text: 'We work with a carefully chosen set of tools - picked for performance, longevity, and the best outcomes for your project.'
+    intro_text: 'The toolset we build on, picked for performance and longevity.'
     technologies:
       -
         id: tech_wdev_01
         name: Statamic
-        description: 'Our recommended CMS for most new builds. Flat-file, fast, and secure - without the database overhead or plugin bloat that other platforms carry.'
+        description: ''
         icon: statamic.svg
         type: new_set
         enabled: true
       -
         id: tech_wdev_02
         name: WordPress
-        description: 'When clients need WordPress, we build it properly - clean code, minimal plugins, and security hardened from the ground up.'
+        description: ''
         icon: wordpress.svg
         type: new_set
         enabled: true
       -
         id: tech_wdev_03
         name: Alpine.js
-        description: 'Lightweight JavaScript for all front-end interactivity. Small footprint, no build step required, powerful enough for everything we need.'
+        description: ''
         icon: alpine.js.svg
         type: new_set
         enabled: true
       -
         id: tech_wdev_04
         name: 'Tailwind CSS'
-        description: 'Utility-first CSS that lets us build completely custom designs at speed. No overriding default styles, no bloated stylesheets.'
+        description: ''
         icon: tailwind-css.svg
         type: new_set
         enabled: true
       -
         id: tech_wdev_05
         name: Shopify
-        description: 'Our eCommerce platform of choice for consumer brands. Easy to manage, well-supported, and extensible through a solid app ecosystem.'
+        description: ''
         icon: shopify.svg
         type: new_set
         enabled: true
       -
         id: tech_wdev_06
         name: WooCommerce
-        description: 'For clients who prefer eCommerce on WordPress. Fully owned, highly configurable, and no monthly platform fees.'
+        description: ''
         icon: woocommerce-favicon-white.svg
         type: new_set
         enabled: true
       -
         id: tech_wdev_07
         name: HTML5
-        description: 'Semantic, accessible markup at the foundation of every build - structured correctly for performance, SEO, and assistive technologies.'
+        description: ''
         icon: html5.svg
         type: new_set
         enabled: true
       -
         id: tech_wdev_08
         name: CSS3
-        description: 'Modern CSS for layouts, transitions, and visual behaviour. Clean and maintainable - not fighting against framework defaults.'
+        description: ''
         icon: css3.svg
         type: new_set
         enabled: true
       -
         id: tech_wdev_09
         name: PHP
-        description: 'The server-side language powering WordPress, WooCommerce, Laravel, and Statamic. We write modern, clean PHP built for longevity.'
+        description: ''
         icon: php.svg
         type: new_set
         enabled: true
       -
         id: tech_wdev_10
         name: JavaScript
-        description: 'Progressive JavaScript for interactivity and dynamic behaviour - applied where it adds real value, never as unnecessary bloat.'
+        description: ''
         icon: javascript.svg
         type: new_set
         enabled: true
       -
         id: tech_wdev_11
         name: MySQL
-        description: 'The relational database behind WordPress and WooCommerce. We configure and optimise it properly from day one.'
+        description: ''
         icon: mysql.svg
         type: new_set
         enabled: true
     type: tech_carousel
-    enabled: true
-  -
-    id: features_grid_wdev_01
-    title: 'What We Build For'
-    intro_text: 'Every development decision we make comes back to these three commitments.'
-    items:
-      -
-        id: fg_wdev_01
-        title: 'Performance First'
-        text: "Every site we build targets strong Core Web Vitals and fast load times. Performance is built into every architectural decision - not optimised in at the end when there's a problem."
-        type: new_set
-        enabled: true
-      -
-        id: fg_wdev_02
-        title: 'Clean, Maintainable Code'
-        text: "No shortcuts, no bloat. Code that's easy to extend, update, and hand over. We write it as if we'll be maintaining it forever - because often, we will."
-        type: new_set
-        enabled: true
-      -
-        id: fg_wdev_03
-        title: 'Security Throughout'
-        text: "Security is considered from day one - server configuration, input handling, dependency management. Not patched in afterwards when there's already a problem."
-        type: new_set
-        enabled: true
-    type: features_grid
     enabled: true
   -
     id: process_carousel_wdev_01
@@ -249,248 +525,6 @@ page_builder:
         type: new_set
         enabled: true
     type: process_carousel
-    enabled: true
-  -
-    id: prose_wdev_wordpress
-    above_title: WordPress
-    above_title_variant: above-title--secondary
-    title: 'WordPress development'
-    body:
-      -
-        type: paragraph
-        content:
-          -
-            type: text
-            text: 'The bulk of our development work is on '
-          -
-            type: text
-            marks:
-              -
-                type: link
-                attrs:
-                  href: /services/wordpress-websites
-            text: WordPress
-          -
-            type: text
-            text: '. Not because we default to it, but because it is still the sensible answer when a business needs a familiar CMS, the plugin ecosystem, and something a marketing team can update without a developer holding their hand.'
-      -
-        type: paragraph
-        content:
-          -
-            type: text
-            text: 'What we do differently is what we do not do. No premium themes. No page builders. Sites are hand-coded from the ground up with a lean set of plugins, chosen deliberately rather than out of habit. That is the difference between a WordPress site that runs fast, stays secure and holds up over five years, and a WordPress site that is a maintenance liability by year two.'
-      -
-        type: paragraph
-        content:
-          -
-            type: text
-            text: 'If you have a WordPress site now and are asking whether it needs a rebuild, most of the time the answer is somewhere in the middle. A properly-scoped audit gives you a clear picture of what to keep, what to replace, and where the technical debt actually lives.'
-    image_position: right
-    type: prose_section
-    enabled: true
-    image: webdev-wearejungle-45.jpg
-  -
-    id: prose_wdev_shopify
-    above_title: E-Commerce
-    above_title_variant: above-title--secondary
-    title: 'Shopify and e-commerce development'
-    body:
-      -
-        type: paragraph
-        content:
-          -
-            type: text
-            text: 'For anything selling online, '
-          -
-            type: text
-            marks:
-              -
-                type: link
-                attrs:
-                  href: /services/shopify-websites
-            text: Shopify
-          -
-            type: text
-            text: ' is the sensible default. Modern infrastructure, a checkout that just works, sane payment processing, PCI compliance handled without you thinking about it. Every '
-          -
-            type: text
-            marks:
-              -
-                type: link
-                attrs:
-                  href: /services/e-commerce
-            text: 'e-commerce site'
-          -
-            type: text
-            text: ' we build is fully custom on the front - no marketplace themes - with WooCommerce or Shopify Plus level customisation on the back where needed.'
-      -
-        type: paragraph
-        content:
-          -
-            type: text
-            text: 'Common integrations: Klaviyo, Mailchimp, Zapier, ShipStation, Xero, third-party stock systems, custom middleware where an integration does not exist off the shelf. Google Merchant, Meta Pixel and paid-media tracking configured properly against real conversion events, not a guessed-at pixel fire.'
-    image_position: left
-    type: prose_section
-    enabled: true
-    image: 'shopify-wearejunglebrandshoot-iggy&lime-23.jpg'
-  -
-    id: prose_wdev_woocommerce
-    above_title: WooCommerce
-    above_title_variant: above-title--secondary
-    title: 'WooCommerce development'
-    body:
-      -
-        type: paragraph
-        content:
-          -
-            type: text
-            text: 'When the store needs to sit inside a WordPress site rather than on Shopify, '
-          -
-            type: text
-            marks:
-              -
-                type: link
-                attrs:
-                  href: /services/woocommerce-websites
-            text: WooCommerce
-          -
-            type: text
-            text: ' is the answer. Same principles as the rest of our WordPress work: hand-coded theme, minimal plugin surface area, checkout tuned for conversion, integrations handled at the code level rather than through a stack of add-ons that all update on their own schedules.'
-    image_position: right
-    type: prose_section
-    enabled: true
-    image: 'e-com-wearejunglebrandshoot-iggy&lime-23.jpg'
-  -
-    id: prose_wdev_systems
-    above_title: 'Systems and Integrations'
-    above_title_variant: above-title--secondary
-    title: 'Bespoke systems and integrations'
-    body:
-      -
-        type: paragraph
-        content:
-          -
-            type: text
-            text: 'When the site needs to do something a standard CMS cannot handle, or when the business runs on tools that need to talk to the site properly, we build '
-          -
-            type: text
-            marks:
-              -
-                type: link
-                attrs:
-                  href: /services/bespoke-business-systems
-            text: 'bespoke systems and integrations'
-          -
-            type: text
-            text: '. Custom applications, CRM integrations, ERP syncs, API middleware, PDF and document automation, quote builders and lead-capture flows that the standard forms cannot do.'
-      -
-        type: paragraph
-        content:
-          -
-            type: text
-            text: 'The two clearest examples on our books, both from Hampshire businesses, are '
-          -
-            type: text
-            marks:
-              -
-                type: link
-                attrs:
-                  href: /work/qvis
-            text: QVIS
-          -
-            type: text
-            text: ' and '
-          -
-            type: text
-            marks:
-              -
-                type: link
-                attrs:
-                  href: /work/delta-xero
-            text: Delta-Xero
-          -
-            type: text
-            text: '. QVIS runs a full ERP integration with live sync of product data, stock levels and pricing straight from their internal system into the website, so nothing is re-keyed and nothing goes stale. Delta-Xero has automated case study PDFs (a visitor requests a specific case study and gets that exact PDF emailed to them without anyone on the Delta-Xero side clicking send) and a partner locator filterable by country. Both are the kind of build that a template site cannot support and a page builder will actively fight.'
-    image_position: left
-    type: prose_section
-    enabled: true
-    image: wearejungle-45-webdev.jpg
-  -
-    id: prose_wdev_migrations
-    above_title: Migrations
-    above_title_variant: above-title--secondary
-    title: 'Website migrations'
-    body:
-      -
-        type: paragraph
-        content:
-          -
-            type: text
-            text: 'Moving a website between platforms is a specialism in its own right. The rebuild is the easy part. What takes the care is not losing what the old site had earned in search: mapping every URL that gets traffic to its equivalent on the new site, keeping the URL structure sensible where it can stay the same, updating internal links, then watching Search Console after launch and fixing what needs fixing.'
-      -
-        type: paragraph
-        content:
-          -
-            type: text
-            text: ''
-          -
-            type: text
-            marks:
-              -
-                type: link
-                attrs:
-                  href: /work/cs-garden-offices
-            text: 'CS Garden Offices'
-          -
-            type: text
-            text: ' came off Wix onto a fully custom build without losing Google Ads tracking - the campaign kept running against the old site until launch, then switched cleanly to the new URLs. '
-          -
-            type: text
-            marks:
-              -
-                type: link
-                attrs:
-                  href: /work/pro-sealants
-            text: 'Pro Sealants'
-          -
-            type: text
-            text: ' moved off WordPress-and-Elementor onto Shopify and made their first online sale within a week of launch. '
-          -
-            type: text
-            marks:
-              -
-                type: link
-                attrs:
-                  href: /work/my-learning-cloud
-            text: 'My Learning Cloud'
-          -
-            type: text
-            text: ' came off Elementor entirely onto a custom WordPress theme, saw courses page load times drop from over 12 seconds to under one, and monthly revenue climb 410 percent within months. Migration is not just moving files. It is the difference between a rebuild that keeps its ranking and one that starts from zero.'
-    image_position: right
-    type: prose_section
-    enabled: true
-    image: 'wearejunglebrandshoot-iggy&lime-205.jpg'
-  -
-    id: work_carousel_wdev_recent
-    above_title: 'Recent Development Work'
-    above_title_variant: above-title--secondary
-    title: 'Recent development (work)'
-    text:
-      -
-        type: paragraph
-        content:
-          -
-            type: text
-            text: 'Custom builds with integrations, migrations off Wix or Elementor, ERP or CRM syncs, bespoke systems - if your project needs that shape, we would love to talk.'
-    work:
-      - d1b47741-1ae8-40d1-afd1-c5431c023b5f
-      - 2245d7a2-5d4f-40b8-b027-9f41ad7328dc
-      - eecf9a97-b5aa-4b75-8463-79eec3d8ccc0
-      - 3a1c9e7d-4b6f-4a20-9c2e-1e91ad7ec001
-    cta: /contact
-    cta_title: 'Start a project'
-    cta_classes: button--secondary
-    type: work_carousel
     enabled: true
   -
     id: reviews_wdev_01
@@ -642,18 +676,18 @@ page_builder:
   -
     id: faq_accordion_wdev_01
     above_title: FAQs
-    title: 'Web development frequently asked questions'
+    title: 'Web development FAQs'
     items:
       -
         id: faq_wdev_cost
-        question: 'How much does web development cost?'
+        question: 'How much does bespoke web development cost?'
         answer:
           -
             type: paragraph
             content:
               -
                 type: text
-                text: 'Custom development projects start from £4,500 + VAT. Bigger builds with integrations, custom applications or e-commerce run higher. Every project is scoped individually and quoted fixed before it starts. Full pricing is on the '
+                text: 'Custom builds start from £4,500 + VAT. Projects with integrations, custom applications or e-commerce cost more. Every project is scoped individually and given a fixed quote before it starts. The full breakdown is on the '
               -
                 type: text
                 marks:
@@ -668,18 +702,6 @@ page_builder:
         type: new_set
         enabled: true
       -
-        id: faq_wdev_platform
-        question: 'Which platform should my website be built on?'
-        answer:
-          -
-            type: paragraph
-            content:
-              -
-                type: text
-                text: 'It depends on what the site needs to do. WordPress remains the default for content-heavy sites that need the ecosystem and a familiar editor. Statamic wins for marketing teams that want to move fast without waiting on developers. Shopify is the sensible answer for most e-commerce. WooCommerce sits between the two when the shop needs to live inside a WordPress site. We recommend the right platform during discovery, once we understand what the site actually needs to do.'
-        type: new_set
-        enabled: true
-      -
         id: faq_wdev_integrate
         question: 'Can you integrate my website with our existing systems?'
         answer:
@@ -688,29 +710,7 @@ page_builder:
             content:
               -
                 type: text
-                text: 'Yes. CRM, ERP, quoting tools, booking systems, marketing platforms, payment gateways, custom middleware - if it has a documented API or webhook, we can integrate with it. Real examples: '
-              -
-                type: text
-                marks:
-                  -
-                    type: link
-                    attrs:
-                      href: /work/qvis
-                text: QVIS
-              -
-                type: text
-                text: ' has a full ERP integration with live product sync, and '
-              -
-                type: text
-                marks:
-                  -
-                    type: link
-                    attrs:
-                      href: /work/delta-xero
-                text: Delta-Xero
-              -
-                type: text
-                text: ' has an automated case study PDF flow that fires without anyone on their side touching it. If your integration needs are unusual, we would rather scope it properly before quoting than guess.'
+                text: "Yes. CRMs, ERPs, quote tools, booking systems, marketing platforms and payment gateways. If it has a documented API or webhook, we can connect to it, and if it doesn't, as with QVIS's SAP system, we'll work out how the data moves and build around it."
         type: new_set
         enabled: true
       -
@@ -722,31 +722,31 @@ page_builder:
             content:
               -
                 type: text
-                text: 'Yes, and we do it regularly. WordPress to Shopify, Wix to custom WordPress, Elementor to a clean custom theme, Squarespace to WordPress or Statamic. We handle URL mapping, redirect setup and Search Console monitoring so the rankings and traffic the old site earned are preserved as much as possible.'
+                text: 'Yes, and we do it regularly: WordPress to Shopify, Wix to a custom build, Elementor to a clean custom theme, Squarespace to WordPress or Statamic. We handle the URL mapping, redirects and post-launch checks so the site keeps the rankings and traffic it has earned.'
         type: new_set
         enabled: true
       -
         id: faq_wdev_own_code
-        question: 'Do I own the code once the project is finished?'
+        question: 'Do I own the code and the domain?'
         answer:
           -
             type: paragraph
             content:
               -
                 type: text
-                text: 'Yes. You own the code, the domain, the hosting account, the CMS, the designs and every third-party account we set up in your name. No lock-ins, no clauses that transfer ownership if you leave. If we part company, you keep the site.'
+                text: 'Yes. You own the code, the domain, the hosting account, the CMS, the designs and every third-party account we set up in your name. No lock-ins, and if we part ways, you keep everything.'
         type: new_set
         enabled: true
       -
         id: faq_wdev_edit
-        question: 'Will I be able to edit the website myself?'
+        question: 'Will my team be able to edit the website?'
         answer:
           -
             type: paragraph
             content:
               -
                 type: text
-                text: 'Yes. Every site we build ships with a CMS you and your team can use directly. Content, images, blog posts, new pages, product changes on e-commerce sites - all editable without a developer. We include CMS training at handover so the team is comfortable running the site on day one, and support plans are available if you want a developer on hand for the bigger changes.'
+                text: 'Yes. Every site comes with a CMS your team can use without a developer, and we train you on it at handover. Support plans are there if you want us on hand for bigger changes.'
         type: new_set
         enabled: true
       -
@@ -758,7 +758,7 @@ page_builder:
             content:
               -
                 type: text
-                text: 'Our developers work from our studio in Portsmouth, Hampshire. All code is written in-house by senior developers - no offshoring, no overnight teams. We work with clients across Hampshire and the south coast, as well as the rest of the UK, in person when it helps and remotely otherwise.'
+                text: "We're a UK web development company with our studio in Hilsea, Portsmouth. All code is written in-house, with no offshoring and no overnight teams. We work with businesses across Hampshire and the rest of the UK."
         type: new_set
         enabled: true
     type: faq_accordion
@@ -778,6 +778,7 @@ page_builder:
     book_appointment: true
     illustration: julius-ipad.svg
     type: cta_block
+    julius_variant: laptop
     enabled: true
     book_appointment_2: false
 use_meta_keywords: false
@@ -787,6 +788,6 @@ sitemap_priority: '0.5'
 sitemap_changefreq: daily
 override_twitter_settings: false
 updated_by: 58fc95e0-3fe5-49b8-aa57-e8aa20e69afa
-updated_at: 1784026829
+updated_at: 1796896574
 card_image: web-development.jpg
 ---
