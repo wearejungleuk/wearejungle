@@ -5,7 +5,7 @@ layout: layout
 date: true
 date_behavior:
   past: public
-  future: public
+  future: private
 taxonomies:
   - blog_categories
 blueprints:
