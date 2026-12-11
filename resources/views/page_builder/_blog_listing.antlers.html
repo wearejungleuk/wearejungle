@@ -11,18 +11,51 @@
     </div>
 </section>
 
-<section class="pb-16 lg:pb-24" x-data="{
-    activeCategory: 'all',
-    fading: false,
-    setCategory(cat) {
-        if (cat === this.activeCategory) return;
-        this.fading = true;
-        setTimeout(() => {
-            this.activeCategory = cat;
-            this.$nextTick(() => { this.fading = false; });
-        }, 200);
-    }
-}">
+<section
+    class="pb-16 lg:pb-24"
+    x-data="{
+        activeCategory: 'all',
+        visibleCount: 6,
+        totalMatched: 0,
+        fading: false,
+        setCategory(cat) {
+            if (cat === this.activeCategory) return;
+            this.fading = true;
+            setTimeout(() => {
+                this.activeCategory = cat;
+                this.visibleCount = 6;
+                this.applyVisibility();
+                this.$nextTick(() => { this.fading = false; });
+            }, 200);
+        },
+        loadMore() {
+            this.visibleCount += 6;
+            this.applyVisibility();
+        },
+        applyVisibility() {
+            const articles = this.$root.querySelectorAll('article[data-cats]');
+            let shown = 0;
+            let matched = 0;
+            articles.forEach(a => {
+                const cats = a.dataset.cats.split(' ');
+                const isMatch = this.activeCategory === 'all' || cats.includes(this.activeCategory);
+                if (isMatch) {
+                    matched++;
+                    if (shown < this.visibleCount) {
+                        a.style.display = '';
+                        shown++;
+                    } else {
+                        a.style.display = 'none';
+                    }
+                } else {
+                    a.style.display = 'none';
+                }
+            });
+            this.totalMatched = matched;
+        }
+    }"
+    x-init="applyVisibility()"
+>
     <div class="container">
 
         <div class="flex flex-wrap gap-3 mb-10 lg:mb-14 js-fade-up">
@@ -49,7 +82,6 @@
             {{ collection:blog sort="date:desc" }}
             <article
                 data-cats="all {{ blog_categories }}{{ slug }} {{ /blog_categories }}"
-                x-show="activeCategory === 'all' || $el.dataset.cats.split(' ').includes(activeCategory)"
                 class="flex flex-col js-fade-up"
             >
                 {{ if featured_image }}
@@ -71,6 +103,20 @@
                 </a>
             </article>
             {{ /collection:blog }}
+        </div>
+
+        <div
+            class="mt-12 lg:mt-16 flex justify-center"
+            x-show="visibleCount < totalMatched"
+            x-cloak
+        >
+            <button
+                type="button"
+                @click="loadMore()"
+                class="button button--secondary"
+            >
+                <span>Load more</span>
+            </button>
         </div>
 
     </div>

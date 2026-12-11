@@ -1,0 +1,140 @@
+{{#
+    Author show page.
+    Blue hero with the WellSeen-style pink offset portrait on the right,
+    an "Articles by X" grid below, and the standard end-of-blog CTA to close.
+    Matches the WellSeen reference but uses WAJ brand tokens throughout.
+#}}
+
+{{# Back link + hero. Content sits directly in the page container (no inner card wrapper) so the author name lines up horizontally with the "All Blogs" back link above it. The blue page background already provides the hero surface - an extra blue card wrapper added nothing except indent. #}}
+<section class="pt-[150px] pb-12 lg:pt-[200px] lg:pb-20">
+    <div class="container">
+        <div class="mb-10 lg:mb-14">
+            <a href="/blog" class="inline-flex items-center gap-2 font-regular text-[13px] uppercase tracking-widest hover:text-brand-secondary transition-colors duration-200">
+                <i class="fa-sharp fa-regular fa-arrow-left text-[11px]"></i>
+                All Blogs
+            </a>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-[1fr_440px] xl:grid-cols-[1fr_470px] gap-10 lg:gap-16 items-center">
+
+            {{# Left: copy #}}
+            <div>
+                <div class="mb-6 js-fade-up">
+                    {{ partial:components/above-title title="We Are Jungle · Author" classes="above-title--secondary" }}
+                </div>
+
+                <h1 class="font-heading uppercase text-[46px] sm:text-[64px] lg:text-[80px] xl:text-[96px] leading-[0.95] text-white mb-3 js-fade-up">{{ title }}</h1>
+
+                {{ if role }}
+                <p class="font-heading uppercase text-[20px] lg:text-[26px] text-brand-secondary leading-none mb-6 js-fade-up">{{ role }}</p>
+                {{ /if }}
+
+                {{ if short_bio }}
+                <p class="text-white text-[17px] lg:text-[19px] leading-relaxed mb-8 js-fade-up max-w-[640px]">{{ short_bio }}</p>
+                {{ /if }}
+
+                {{# Facts row #}}
+                <div class="border-t border-brand-secondary pt-6 mb-8 grid grid-cols-1 sm:grid-cols-3 gap-6 js-fade-up max-w-[640px]">
+                    {{ if role }}
+                    <div>
+                        <p class="font-heading uppercase text-[12px] tracking-[0.1em] text-brand-secondary mb-2">Role</p>
+                        <p class="font-regular text-white text-[15px] lg:text-[17px] leading-tight">{{ role }}</p>
+                    </div>
+                    {{ /if }}
+                    {{ if experience }}
+                    <div>
+                        <p class="font-heading uppercase text-[12px] tracking-[0.1em] text-brand-secondary mb-2">Experience</p>
+                        <p class="font-regular text-white text-[15px] lg:text-[17px] leading-tight">{{ experience }}</p>
+                    </div>
+                    {{ /if }}
+                    {{ if location }}
+                    <div>
+                        <p class="font-heading uppercase text-[12px] tracking-[0.1em] text-brand-secondary mb-2">Based in</p>
+                        <p class="font-regular text-white text-[15px] lg:text-[17px] leading-tight">{{ location }}</p>
+                    </div>
+                    {{ /if }}
+                </div>
+
+                {{ if linkedin_url }}
+                <div class="js-fade-up">
+                    {{ partial:components/button url="{linkedin_url}" title="Connect on LinkedIn" target="_blank" classes="button--secondary" }}
+                </div>
+                {{ /if }}
+            </div>
+
+            {{# Right: portrait with pink offset panel #}}
+            {{ if portrait }}
+            <div class="relative mx-auto lg:mx-0 w-full max-w-[380px] lg:max-w-none lg:w-[420px] aspect-[420/500]">
+                {{# Pink offset panel - desktop only #}}
+                <div class="hidden lg:block absolute bg-brand-secondary border-[2px] border-black rounded-[32px] w-full h-full top-[40px] left-[40px]"></div>
+                {{# Portrait #}}
+                <div class="relative border-[2px] border-black rounded-[32px] overflow-hidden w-full h-full">
+                    {{ glide:portrait width="840" height="1000" fit="crop_focal" }}
+                        <img src="{{ url }}" alt="{{ title }}" class="w-full h-full object-cover" loading="eager">
+                    {{ /glide:portrait }}
+                </div>
+            </div>
+            {{ /if }}
+
+        </div>
+    </div>
+</section>
+
+{{# Long bio (optional) #}}
+{{ if long_bio }}
+<section class="pb-16 lg:pb-24">
+    <div class="container">
+        <div class="max-w-[820px] mx-auto">
+            <div class="bard text-[17px] lg:text-[19px] leading-relaxed js-fade-up">
+                {{ long_bio }}
+            </div>
+        </div>
+    </div>
+</section>
+{{ /if }}
+
+{{# Articles by this author. Black rounded panel matches the blog's Read Next pattern so the section reads as a distinct unit on top of the blue page. Load-more reveals items in batches of 6 via Alpine. #}}
+{{ collection:blog author_name:is="{title}" sort="date:desc" as="articles" }}
+{{ if articles | count > 0 }}
+<section class="bg-black py-16 lg:py-24 rounded-[60px] lg:rounded-[100px] mb-16 lg:mb-24" x-data="{ visible: 6, total: {{ articles | count }} }">
+    <div class="container">
+        <div class="mb-8 lg:mb-12 js-fade-up">
+            <h2 class="font-heading uppercase text-[38px] sm:text-[48px] lg:text-[48px] leading-none text-white">Articles by {{ title }}</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 lg:gap-10">
+            {{ articles }}
+                <article class="flex flex-col js-fade-up" x-show="{{ index }} < visible" x-cloak>
+                    {{ if featured_image }}
+                    <a href="{{ url }}" class="block overflow-hidden mb-5" style="border-radius: 10px">
+                        {{ glide:featured_image width="700" height="470" fit="crop_focal" }}
+                            <img src="{{ url }}" alt="{{ title }}" class="w-full aspect-[3/2] object-cover transition-transform duration-500 hover:scale-105" loading="lazy">
+                        {{ /glide:featured_image }}
+                    </a>
+                    {{ /if }}
+                    <h3 class="font-heading uppercase text-[20px] lg:text-[24px] leading-tightest text-white mb-3">
+                        <a href="{{ url }}" class="hover:text-brand-secondary transition-colors duration-200">{{ title }}</a>
+                    </h3>
+                    {{ if excerpt }}
+                    <p class="text-[15px] text-white leading-relaxed mb-4">{{ excerpt }}</p>
+                    {{ /if }}
+                    <a href="{{ url }}" class="inline-flex items-center gap-3 font-heading uppercase text-brand-secondary text-[14px] tracking-wide hover:gap-5 transition-all duration-200 mt-auto">
+                        Read Blog
+                        <i class="fa-sharp fa-regular fa-arrow-up-right text-[12px]"></i>
+                    </a>
+                </article>
+            {{ /articles }}
+        </div>
+
+        <div class="mt-12 lg:mt-16 flex justify-center" x-show="visible < total" x-cloak>
+            <button type="button" @click="visible += 6" class="button button--secondary">
+                <span>Load more</span>
+            </button>
+        </div>
+    </div>
+</section>
+{{ /if }}
+{{ /collection:blog }}
+
+{{# Standard end-of-page CTA (reuse the blog CTA partial so copy and layout stay in step) #}}
+{{ partial:components/blog-bottom-cta bottom_cta_heading="Talk to the person who writes the posts" bottom_cta_text="If you have a project or a question the posts do not answer, book a 30-minute call. You will speak to the team, not an account manager." julius_variant="waving" }}

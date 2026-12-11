@@ -1,0 +1,123 @@
+title: Author
+tabs:
+  main:
+    display: Content
+    sections:
+      -
+        display: Author
+        fields:
+          -
+            handle: title
+            field:
+              type: text
+              required: true
+              display: 'Full name'
+              instructions: 'Exact byline string, e.g. "Brad Goddard". Must match what blog posts carry in author_name so Articles by X picks them up.'
+              validate:
+                - required
+          -
+            handle: role
+            field:
+              type: text
+              required: true
+              display: Role
+              instructions: 'e.g. Founder, We Are Jungle'
+          -
+            handle: short_bio
+            field:
+              type: textarea
+              display: 'Hero bio'
+              instructions: 'Two short sentences. Sits under the name in the hero.'
+          -
+            handle: portrait
+            field:
+              type: assets
+              container: assets
+              max_files: 1
+              display: Portrait
+              instructions: 'Vertical portrait. Target 840 x 1000 or similar.'
+          -
+            handle: experience
+            field:
+              type: text
+              display: 'Experience fact'
+              instructions: 'Short line, e.g. "12+ years in web".'
+          -
+            handle: location
+            field:
+              type: text
+              display: 'Based in'
+              instructions: 'e.g. Portsmouth'
+          -
+            handle: linkedin_url
+            field:
+              type: text
+              display: 'LinkedIn URL'
+              input_type: url
+          -
+            handle: long_bio
+            field:
+              type: bard
+              display: 'Long bio (optional)'
+              instructions: 'Full about section. Sits under the hero if filled.'
+              remove_empty_nodes: false
+              container: assets
+              buttons:
+                - h2
+                - h3
+                - bold
+                - italic
+                - unorderedlist
+                - orderedlist
+                - removeformat
+                - quote
+                - anchor
+  seo:
+    display: SEO
+    sections:
+      -
+        fields:
+          -
+            handle: meta_title
+            field:
+              type: text
+              display: 'Meta title'
+          -
+            handle: meta_description
+            field:
+              type: textarea
+              display: 'Meta description'
+          -
+            handle: no_index_page
+            field:
+              type: toggle
+              display: 'No index'
+          -
+            handle: sitemap_priority
+            field:
+              type: select
+              display: 'Sitemap priority'
+              options:
+                '0.3': '0.3'
+                '0.5': '0.5'
+                '0.7': '0.7'
+          -
+            handle: sitemap_changefreq
+            field:
+              type: select
+              display: 'Sitemap change frequency'
+              options:
+                weekly: Weekly
+                monthly: Monthly
+                yearly: Yearly
+  sidebar:
+    display: Sidebar
+    sections:
+      -
+        fields:
+          -
+            handle: slug
+            field:
+              type: slug
+              localizable: true
+              validate: 'max:200'

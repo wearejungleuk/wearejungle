@@ -19,15 +19,28 @@
             {{ if excerpt }}
             <p class="text-[17px] lg:text-[18px] leading-relaxed mb-8">{{ excerpt }}</p>
             {{ /if }}
-            {{# Author row #}}
+            {{# Author row. Links author name and avatar to the matching author page when we have one, plain otherwise. Add new authors here as the roster grows. #}}
+            {{ if author_name == 'Brad Goddard' }}
+                {{ author_url = '/authors/brad-goddard' }}
+            {{ elseif author_name == 'Kay Goddard' }}
+                {{ author_url = '/authors/kay-goddard' }}
+            {{ /if }}
             <div class="inline-flex items-center gap-3 justify-center flex-wrap">
                 {{ if author_avatar }}
                 {{ glide:author_avatar width="48" height="48" fit="crop_focal" }}
+                {{ if author_url }}
+                <a href="{{ author_url }}" class="block flex-shrink-0"><img src="{{ url }}" alt="{{ author_name }}" class="w-[48px] h-[48px] object-cover" style="border-radius: 50%"></a>
+                {{ else }}
                 <img src="{{ url }}" alt="{{ author_name }}" class="w-[48px] h-[48px] object-cover flex-shrink-0" style="border-radius: 50%">
+                {{ /if }}
                 {{ /glide:author_avatar }}
                 {{ /if }}
                 {{ if author_name }}
+                {{ if author_url }}
+                <a href="{{ author_url }}" class="font-regular text-[14px] font-medium hover:text-brand-secondary transition-colors duration-200">{{ author_name }}</a>
+                {{ else }}
                 <span class="font-regular text-[14px] font-medium">{{ author_name }}</span>
+                {{ /if }}
                 {{ /if }}
                 {{ if author_role }}
                 <span class="text-brand-primary opacity-40">·</span>
